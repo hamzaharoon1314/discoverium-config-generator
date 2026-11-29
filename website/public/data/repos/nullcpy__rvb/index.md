@@ -4,41 +4,50 @@ Release source: `latest`
 
 | App | Package ID | Asset Filename | Version | Play Store | Config  |
 |---|---|---|---|---|---|
-| **Automate** | com.llamalab.automate | automate-bholeykabhakt-v1.54.0-play-arm64-v8a.apk | 1.54.0-play | [Play Store](https://play.google.com/store/apps/details?id=com.llamalab.automate) | [JSON Config](./discoverium/com.llamalab.automate__automate-bholeykabhakt-v1.54.0-play-arm64-v8a.json) |
-| **Automate** | com.llamalab.automate | automate-bholeykabhakt-v1.54.0-play-arm-v7a.apk | 1.54.0-play | [Play Store](https://play.google.com/store/apps/details?id=com.llamalab.automate) | [JSON Config](./discoverium/com.llamalab.automate__automate-bholeykabhakt-v1.54.0-play-arm-v7a.json) |
-| **Autosync** | com.ttxapps.autosync | autosync-bholeykabhakt-v7.8.3-arm64-v8a.apk | 7.8.3 | [Play Store](https://play.google.com/store/apps/details?id=com.ttxapps.autosync) | [JSON Config](./discoverium/com.ttxapps.autosync__autosync-bholeykabhakt-v7.8.3-arm64-v8a.json) |
-| **Backdrops** | com.backdrops.wallpapers | backdrops-bholeykabhakt-v6.6-arm-v7a.apk | 6.6 | [Play Store](https://play.google.com/store/apps/details?id=com.backdrops.wallpapers) | [JSON Config](./discoverium/com.backdrops.wallpapers__backdrops-bholeykabhakt-v6.6-arm-v7a.json) |
-| **Backdrops** | com.backdrops.wallpapers | backdrops-bholeykabhakt-v6.6-arm64-v8a.apk | 6.6 | [Play Store](https://play.google.com/store/apps/details?id=com.backdrops.wallpapers) | [JSON Config](./discoverium/com.backdrops.wallpapers__backdrops-bholeykabhakt-v6.6-arm64-v8a.json) |
-| **inshorts** | com.nis.app | inshorts-bholeykabhakt-v6.13.04-arm-v7a.apk | 6.13.04 | [Play Store](https://play.google.com/store/apps/details?id=com.nis.app) | [JSON Config](./discoverium/com.nis.app__inshorts-bholeykabhakt-v6.13.04-arm-v7a.json) |
-| **inshorts** | com.nis.app | inshorts-bholeykabhakt-v6.13.04-arm64-v8a.apk | 6.13.04 | [Play Store](https://play.google.com/store/apps/details?id=com.nis.app) | [JSON Config](./discoverium/com.nis.app__inshorts-bholeykabhakt-v6.13.04-arm64-v8a.json) |
-| **Speedtest** | org.zwanoo.android.speedtest | speedtest-bholeykabhakt-v7.1.4-arm64-v8a.apk | 7.1.4 | [Play Store](https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest) | [JSON Config](./discoverium/org.zwanoo.android.speedtest__speedtest-bholeykabhakt-v7.1.4-arm64-v8a.json) |
-| **Speedtest** | org.zwanoo.android.speedtest | speedtest-bholeykabhakt-v7.1.4-arm-v7a.apk | 7.1.4 | [Play Store](https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest) | [JSON Config](./discoverium/org.zwanoo.android.speedtest__speedtest-bholeykabhakt-v7.1.4-arm-v7a.json) |
-| **vpnify** | com.vpn.free.hotspot.secure.vpnify | vpnify-bholeykabhakt-v2.2.9-arm-v7a.apk | 2.2.9 | [Play Store](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) | [JSON Config](./discoverium/com.vpn.free.hotspot.secure.vpnify__vpnify-bholeykabhakt-v2.2.9-arm-v7a.json) |
-| **vpnify** | com.vpn.free.hotspot.secure.vpnify | vpnify-bholeykabhakt-v2.2.9-arm64-v8a.apk | 2.2.9 | [Play Store](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) | [JSON Config](./discoverium/com.vpn.free.hotspot.secure.vpnify__vpnify-bholeykabhakt-v2.2.9-arm64-v8a.json) |
+| **AliExpress** | com.alibaba.aliexpresshd | aliexpress-hxreborn-v8.180.1-arm-v7a.apk | 8.180.1 | [Play Store](https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd) | [JSON Config](./discoverium/com.alibaba.aliexpresshd__aliexpress-hxreborn-v8.180.1-arm-v7a.json) |
+| **AliExpress** | com.alibaba.aliexpresshd | aliexpress-hxreborn-v8.180.1-arm64-v8a.apk | 8.180.1 | [Play Store](https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd) | [JSON Config](./discoverium/com.alibaba.aliexpresshd__aliexpress-hxreborn-v8.180.1-arm64-v8a.json) |
+| **Lumo** | me.proton.android.lumo | proton-lumo-hxreborn-v2.2.0-nogms-all.apk | 2.2.0-nogms | [Play Store](https://play.google.com/store/apps/details?id=me.proton.android.lumo) | [JSON Config](./discoverium/me.proton.android.lumo__proton-lumo-hxreborn-v2.2.0-nogms-all.json) |
+| **Proton Mail** | ch.protonmail.android | proton-mail-hxreborn-v7.12.1-arm-v7a.apk | 7.12.1 | [Play Store](https://play.google.com/store/apps/details?id=ch.protonmail.android) | [JSON Config](./discoverium/ch.protonmail.android__proton-mail-hxreborn-v7.12.1-arm-v7a.json) |
+| **Proton Mail** | ch.protonmail.android | proton-mail-hxreborn-v7.12.1-arm64-v8a.apk | 7.12.1 | [Play Store](https://play.google.com/store/apps/details?id=ch.protonmail.android) | [JSON Config](./discoverium/ch.protonmail.android__proton-mail-hxreborn-v7.12.1-arm64-v8a.json) |
+| **Proton Pass** | proton.android.pass | proton-pass-hxreborn-v1.41.5-arm-v7a.apk | 1.41.5 | [Play Store](https://play.google.com/store/apps/details?id=proton.android.pass) | [JSON Config](./discoverium/proton.android.pass__proton-pass-hxreborn-v1.41.5-arm-v7a.json) |
+| **Proton Pass** | proton.android.pass | proton-pass-hxreborn-v1.41.5-arm64-v8a.apk | 1.41.5 | [Play Store](https://play.google.com/store/apps/details?id=proton.android.pass) | [JSON Config](./discoverium/proton.android.pass__proton-pass-hxreborn-v1.41.5-arm64-v8a.json) |
+| **Proton VPN** | ch.protonvpn.android | proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.apk | 5.21.57.0 | [Play Store](https://play.google.com/store/apps/details?id=ch.protonvpn.android) | [JSON Config](./discoverium/ch.protonvpn.android__proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.json) |
+| **Proton VPN** | ch.protonvpn.android | proton-vpn-hxreborn-v5.21.57.0-arm-v7a.apk | 5.21.57.0 | [Play Store](https://play.google.com/store/apps/details?id=ch.protonvpn.android) | [JSON Config](./discoverium/ch.protonvpn.android__proton-vpn-hxreborn-v5.21.57.0-arm-v7a.json) |
+| **ReadEra** | org.readera | readera-hxreborn-v26.11.06+2360-all.apk | 26.11.06+2360 | [Play Store](https://play.google.com/store/apps/details?id=org.readera) | [JSON Config](./discoverium/org.readera__readera-hxreborn-v26.11.06+2360-all.json) |
+| **Showly** | com.michaldrabik.showly2 | showly-hxreborn-v3.72.0-arm64-v8a.apk | 3.72.0 | [Play Store](https://play.google.com/store/apps/details?id=com.michaldrabik.showly2) | [JSON Config](./discoverium/com.michaldrabik.showly2__showly-hxreborn-v3.72.0-arm64-v8a.json) |
+| **Showly** | com.michaldrabik.showly2 | showly-hxreborn-v3.72.0-arm-v7a.apk | 3.72.0 | [Play Store](https://play.google.com/store/apps/details?id=com.michaldrabik.showly2) | [JSON Config](./discoverium/com.michaldrabik.showly2__showly-hxreborn-v3.72.0-arm-v7a.json) |
+| **TeraBox** | com.dubox.drive | terabox-hxreborn-v4.29.0-arm64-v8a.apk | 4.29.0 | [Play Store](https://play.google.com/store/apps/details?id=com.dubox.drive) | [JSON Config](./discoverium/com.dubox.drive__terabox-hxreborn-v4.29.0-arm64-v8a.json) |
+| **TeraBox** | com.dubox.drive | terabox-hxreborn-v4.29.0-arm-v7a.apk | 4.29.0 | [Play Store](https://play.google.com/store/apps/details?id=com.dubox.drive) | [JSON Config](./discoverium/com.dubox.drive__terabox-hxreborn-v4.29.0-arm-v7a.json) |
 
 ## SHA256
 
-- **automate-bholeykabhakt-v1.54.0-play-arm64-v8a.apk**
-  - `16ecdef8722bf31b3a34fb24e29f507e8fbef9aa2a1bab38ac75318900b2b1c1`
-- **automate-bholeykabhakt-v1.54.0-play-arm-v7a.apk**
-  - `61bfc7830c42a05fcf6098a775e69ecae590e839f03a5499db1d07e728008dfc`
-- **autosync-bholeykabhakt-v7.8.3-arm64-v8a.apk**
-  - `05872a85ddec3e90eeb98de8e05a7efb495c625c3100148681765eb4bc796bd5`
-- **backdrops-bholeykabhakt-v6.6-arm-v7a.apk**
-  - `08fdce89b3f4343e9e26ea75fb5804d3b46173718c7a59c2ed97fea664f57771`
-- **backdrops-bholeykabhakt-v6.6-arm64-v8a.apk**
-  - `f648fb98a84140dafcaa9a1f23f34bc657e4348e04ea701b446e23f1ed6166ec`
-- **inshorts-bholeykabhakt-v6.13.04-arm-v7a.apk**
-  - `083e3e588029e307b3e2eb2802920d77897e5d7fca985d9be57c81c2712faf81`
-- **inshorts-bholeykabhakt-v6.13.04-arm64-v8a.apk**
-  - `fc20475fda7f37482eb7471eed8dacfcd4519c557129bad9f0dc737f57d8a067`
-- **speedtest-bholeykabhakt-v7.1.4-arm64-v8a.apk**
-  - `73ff159136c826456eed6781bce6726209adaf71706717443d865b9dc81a39d6`
-- **speedtest-bholeykabhakt-v7.1.4-arm-v7a.apk**
-  - `3b91a9628889723f9d204d8faeb27406cd4a8d627ac9c48bca78c4654b689519`
-- **vpnify-bholeykabhakt-v2.2.9-arm-v7a.apk**
-  - `fba180d63f3371e5e9c76a711d83f473b334c6c88f0e3a0d54697b0a1a610bde`
-- **vpnify-bholeykabhakt-v2.2.9-arm64-v8a.apk**
-  - `208e391df450948be65b2638a86f758bc5845f685ef86fefdd34d853ed996361`
+- **aliexpress-hxreborn-v8.180.1-arm-v7a.apk**
+  - `249437b1c41194226fa0c6260d5b4593db1764cea3b66079477c09b803fbe28e`
+- **aliexpress-hxreborn-v8.180.1-arm64-v8a.apk**
+  - `2247cc97160cfbc0bd29a661bd2abeef29c687660946600b82746dcd5ecf3565`
+- **proton-lumo-hxreborn-v2.2.0-nogms-all.apk**
+  - `833b1f2672287626cf68b79daa19e29d2ac8578172ef8d1067527b221cc9b3ab`
+- **proton-mail-hxreborn-v7.12.1-arm-v7a.apk**
+  - `ddb15b0b1bd1303c97182a12534d99464a8574e4a0caa1a6abde5dd6e104743c`
+- **proton-mail-hxreborn-v7.12.1-arm64-v8a.apk**
+  - `e709ee920b113f44b110e3463058182e5be00ad03896b848a462a9b2f680e6cb`
+- **proton-pass-hxreborn-v1.41.5-arm-v7a.apk**
+  - `ccff2ffe61daa7021625422686c629c9acf9d8236335c5e33bbca35a9e52f06f`
+- **proton-pass-hxreborn-v1.41.5-arm64-v8a.apk**
+  - `ffa1c044aaf37c6cc774eb698ed1c872a9b3c461c648c29eb0096dfa7c6bdcb0`
+- **proton-vpn-hxreborn-v5.21.57.0-arm64-v8a.apk**
+  - `629a7504ed7abc1d3832492d8efdf301c59ffe1772ec7cedcac2f8c47d92f703`
+- **proton-vpn-hxreborn-v5.21.57.0-arm-v7a.apk**
+  - `703944e61f364932602dffeb4acf26aea690f60dbd30a938a6ed778cdaf3a0ab`
+- **readera-hxreborn-v26.11.06+2360-all.apk**
+  - `ee74015c1a63b8caf98b0bd23c1f072ed3e84bef78e6156b26a2bce8a438490e`
+- **showly-hxreborn-v3.72.0-arm64-v8a.apk**
+  - `f60166ce75aaf797d34c7b30ffe34171d231c881394010347cc8ac27606f0bb1`
+- **showly-hxreborn-v3.72.0-arm-v7a.apk**
+  - `6e994a58fd6e195243f16ea9989ec4b26b2c8b70cfa30e089ae4cc30a17064f2`
+- **terabox-hxreborn-v4.29.0-arm64-v8a.apk**
+  - `8a438313344f8c9dcfeb3a339cdeba00843d79d2dd9564de749a0edb48b5852f`
+- **terabox-hxreborn-v4.29.0-arm-v7a.apk**
+  - `21a3627dc9bebe843be14d677533de18587b7739ce56d7fe20efb17ca8c7a54e`
 
 _Automatically generated from GitHub APK release assets with package IDs, SHA256 hashes, and Discoverium import links._
