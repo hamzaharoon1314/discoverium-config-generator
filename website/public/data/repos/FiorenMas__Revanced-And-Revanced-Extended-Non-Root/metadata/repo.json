@@ -1,16 +1,6 @@
 [
   {
     "app_name": "17TRACK",
-    "asset_name": "17track-rimixyz.apk",
-    "package_id": "yqtrack.app",
-    "version_name": "3.1.6896",
-    "sha256": "9f5addf395f523639e921429f92067bcc57e35b039ea3eafbf49a0e59cf7f93e",
-    "play_store_url": "https://play.google.com/store/apps/details?id=yqtrack.app",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/17track-rimixyz.apk",
-    "discoverium_file": "../discoverium/yqtrack.app__17track-rimixyz.json"
-  },
-  {
-    "app_name": "17TRACK",
     "asset_name": "17track-beta-rimixyz.apk",
     "package_id": "yqtrack.app",
     "version_name": "3.1.6896",
@@ -18,6 +8,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=yqtrack.app",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/17track-beta-rimixyz.apk",
     "discoverium_file": "../discoverium/yqtrack.app__17track-beta-rimixyz.json"
+  },
+  {
+    "app_name": "17TRACK",
+    "asset_name": "17track-rimixyz.apk",
+    "package_id": "yqtrack.app",
+    "version_name": "3.1.6896",
+    "sha256": "9f5addf395f523639e921429f92067bcc57e35b039ea3eafbf49a0e59cf7f93e",
+    "play_store_url": "https://play.google.com/store/apps/details?id=yqtrack.app",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/17track-rimixyz.apk",
+    "discoverium_file": "../discoverium/yqtrack.app__17track-rimixyz.json"
   },
   {
     "app_name": "AdGuard",
@@ -74,7 +74,7 @@
     "asset_name": "aliexpress-beta-hxreborn.apk",
     "package_id": "com.alibaba.aliexpresshd",
     "version_name": "8.180.1",
-    "sha256": "d4429fe5fbc34a4fac71b6ca18c8a34878697ec3229a542d6eecc407a6516516",
+    "sha256": "b4078c87314c6f6ff16839b615b79f5d4f8af58005529d69fa9599f3a7761bdd",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/aliexpress-beta-hxreborn.apk",
     "discoverium_file": "../discoverium/com.alibaba.aliexpresshd__aliexpress-beta-hxreborn.json"
@@ -84,7 +84,7 @@
     "asset_name": "aliexpress-hxreborn.apk",
     "package_id": "com.alibaba.aliexpresshd",
     "version_name": "8.180.1",
-    "sha256": "d4429fe5fbc34a4fac71b6ca18c8a34878697ec3229a542d6eecc407a6516516",
+    "sha256": "b4078c87314c6f6ff16839b615b79f5d4f8af58005529d69fa9599f3a7761bdd",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/aliexpress-hxreborn.apk",
     "discoverium_file": "../discoverium/com.alibaba.aliexpresshd__aliexpress-hxreborn.json"
@@ -211,20 +211,10 @@
   },
   {
     "app_name": "Discord",
-    "asset_name": "discord-beta-bettercord.apk",
-    "package_id": "com.discord",
-    "version_name": "355.10 - Stable",
-    "sha256": "81a0918b715e9a2c5a395f2d41fbcd1a24c739ce62b936f04712ccd82f79a8dd",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.discord",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-beta-bettercord.apk",
-    "discoverium_file": "../discoverium/com.discord__discord-beta-bettercord.json"
-  },
-  {
-    "app_name": "Discord",
     "asset_name": "discord-beta-reseam.apk",
     "package_id": "com.discord",
     "version_name": "357.0 - Alpha",
-    "sha256": "f9cbb3ed653b26a3eca0f7bd4e5b54c33a7a4a976683f628b3534a353ddad999",
+    "sha256": "e02313f81d2ad67c09827a984c6446ec906a8ee8b5e2cbb876bf8675b36705fe",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.discord",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-beta-reseam.apk",
     "discoverium_file": "../discoverium/com.discord__discord-beta-reseam.json"
@@ -234,17 +224,27 @@
     "asset_name": "discord-reseam.apk",
     "package_id": "com.discord",
     "version_name": "357.0 - Alpha",
-    "sha256": "c74ef937ecc064c2a154072e62bc0e1e0250ba07375037b2670aa420c89e6b96",
+    "sha256": "98d176e262d152a4736babdecc018597a138545675de823d99c354e8ce091d28",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.discord",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-reseam.apk",
     "discoverium_file": "../discoverium/com.discord__discord-reseam.json"
   },
   {
     "app_name": "Discord",
+    "asset_name": "discord-beta-bettercord.apk",
+    "package_id": "com.discord",
+    "version_name": "355.10 - Stable",
+    "sha256": "979f9089b0a0b4cc3bff5bdc123ba3699d68cad33f9f6df1b5c3852c5ed91c7f",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.discord",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-beta-bettercord.apk",
+    "discoverium_file": "../discoverium/com.discord__discord-beta-bettercord.json"
+  },
+  {
+    "app_name": "Discord",
     "asset_name": "discord-bettercord.apk",
     "package_id": "com.discord",
     "version_name": "355.10 - Stable",
-    "sha256": "81a0918b715e9a2c5a395f2d41fbcd1a24c739ce62b936f04712ccd82f79a8dd",
+    "sha256": "979f9089b0a0b4cc3bff5bdc123ba3699d68cad33f9f6df1b5c3852c5ed91c7f",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.discord",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/discord-bettercord.apk",
     "discoverium_file": "../discoverium/com.discord__discord-bettercord.json"
@@ -333,8 +333,8 @@
     "app_name": "Facebook",
     "asset_name": "facebook-arm64-v8a-beta-hushfacebook.apk",
     "package_id": "com.facebook.katana",
-    "version_name": "588.0.0.42.55",
-    "sha256": "d5ec733e4fc88fa6c77b3d178c45a020e84d52b7d37f46ec7ee7afa3b1879388",
+    "version_name": "589.0.0.103.55",
+    "sha256": "e269d83b4196cb70a96ae5e5dc6df4aae0bc9cb9a7f2a6a59f360b4a75ea7c1f",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.katana",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-beta-hushfacebook.apk",
     "discoverium_file": "../discoverium/com.facebook.katana__facebook-arm64-v8a-beta-hushfacebook.json"
@@ -363,8 +363,8 @@
     "app_name": "Facebook",
     "asset_name": "facebook-arm64-v8a-hushfacebook.apk",
     "package_id": "com.facebook.katana",
-    "version_name": "588.0.0.42.55",
-    "sha256": "d5ec733e4fc88fa6c77b3d178c45a020e84d52b7d37f46ec7ee7afa3b1879388",
+    "version_name": "589.0.0.103.55",
+    "sha256": "e269d83b4196cb70a96ae5e5dc6df4aae0bc9cb9a7f2a6a59f360b4a75ea7c1f",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.katana",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/facebook-arm64-v8a-hushfacebook.apk",
     "discoverium_file": "../discoverium/com.facebook.katana__facebook-arm64-v8a-hushfacebook.json"
@@ -411,16 +411,6 @@
   },
   {
     "app_name": "FX",
-    "asset_name": "fx-file-explorer-beta-heval99.apk",
-    "package_id": "nextapp.fx",
-    "version_name": "9.1.0.8",
-    "sha256": "fdfa9e2eff30c170d56b08adb5ef89226798159034d87dc48c84b57a712f713e",
-    "play_store_url": "https://play.google.com/store/apps/details?id=nextapp.fx",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/fx-file-explorer-beta-heval99.apk",
-    "discoverium_file": "../discoverium/nextapp.fx__fx-file-explorer-beta-heval99.json"
-  },
-  {
-    "app_name": "FX",
     "asset_name": "fx-file-explorer-heval99.apk",
     "package_id": "nextapp.fx",
     "version_name": "9.1.0.8",
@@ -428,6 +418,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=nextapp.fx",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/fx-file-explorer-heval99.apk",
     "discoverium_file": "../discoverium/nextapp.fx__fx-file-explorer-heval99.json"
+  },
+  {
+    "app_name": "FX",
+    "asset_name": "fx-file-explorer-beta-heval99.apk",
+    "package_id": "nextapp.fx",
+    "version_name": "9.1.0.8",
+    "sha256": "fdfa9e2eff30c170d56b08adb5ef89226798159034d87dc48c84b57a712f713e",
+    "play_store_url": "https://play.google.com/store/apps/details?id=nextapp.fx",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/fx-file-explorer-beta-heval99.apk",
+    "discoverium_file": "../discoverium/nextapp.fx__fx-file-explorer-beta-heval99.json"
   },
   {
     "app_name": "FX",
@@ -471,16 +471,6 @@
   },
   {
     "app_name": "Google News",
-    "asset_name": "googlenews-beta-docbt.apk",
-    "package_id": "com.google.android.apps.magazines.morphe",
-    "version_name": "5.163.0.947799485",
-    "sha256": "cc4c0c9a0574507be2d8dbf7c99889113e11b0c18b9c2de5282cee69ac47d6df",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/googlenews-beta-docbt.apk",
-    "discoverium_file": "../discoverium/com.google.android.apps.magazines.morphe__googlenews-beta-docbt.json"
-  },
-  {
-    "app_name": "Google News",
     "asset_name": "googlenews-docbt.apk",
     "package_id": "com.google.android.apps.magazines.morphe",
     "version_name": "5.163.0.947799485",
@@ -488,6 +478,16 @@
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/googlenews-docbt.apk",
     "discoverium_file": "../discoverium/com.google.android.apps.magazines.morphe__googlenews-docbt.json"
+  },
+  {
+    "app_name": "Google News",
+    "asset_name": "googlenews-beta-docbt.apk",
+    "package_id": "com.google.android.apps.magazines.morphe",
+    "version_name": "5.163.0.947799485",
+    "sha256": "cc4c0c9a0574507be2d8dbf7c99889113e11b0c18b9c2de5282cee69ac47d6df",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/googlenews-beta-docbt.apk",
+    "discoverium_file": "../discoverium/com.google.android.apps.magazines.morphe__googlenews-beta-docbt.json"
   },
   {
     "app_name": "Instafel",
@@ -521,16 +521,6 @@
   },
   {
     "app_name": "Instagram",
-    "asset_name": "instagram-arm64-v8a-piko.apk",
-    "package_id": "com.instagram.android",
-    "version_name": "452.1.0.53.64",
-    "sha256": "140972a0d59807399e79b8acad9fa7cde8bd1a70d5a97e9e077443866cbfd3ba",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-piko.apk",
-    "discoverium_file": "../discoverium/com.instagram.android__instagram-arm64-v8a-piko.json"
-  },
-  {
-    "app_name": "Instagram",
     "asset_name": "instagram-armeabi-v7a-revanced.apk",
     "package_id": "com.instagram.android",
     "version_name": "271.1.0.21.84",
@@ -538,6 +528,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-armeabi-v7a-revanced.apk",
     "discoverium_file": "../discoverium/com.instagram.android__instagram-armeabi-v7a-revanced.json"
+  },
+  {
+    "app_name": "Instagram",
+    "asset_name": "instagram-arm64-v8a-piko.apk",
+    "package_id": "com.instagram.android",
+    "version_name": "456.0.0.53.78",
+    "sha256": "e393ff23add335eab49722d5ce77fd5e196e61b697dad1631835bccb544c96c4",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-piko.apk",
+    "discoverium_file": "../discoverium/com.instagram.android__instagram-arm64-v8a-piko.json"
   },
   {
     "app_name": "Instagram",
@@ -561,16 +561,6 @@
   },
   {
     "app_name": "Instagram",
-    "asset_name": "instagram-beta-arm64-v8a-piko.apk",
-    "package_id": "com.instagram.android",
-    "version_name": "456.0.0.53.78",
-    "sha256": "e4a6fe61c73124fc77534c6ce5e7e0453eac0c1982e75998c4a4fabbb0549754",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-beta-arm64-v8a-piko.apk",
-    "discoverium_file": "../discoverium/com.instagram.android__instagram-beta-arm64-v8a-piko.json"
-  },
-  {
-    "app_name": "Instagram",
     "asset_name": "instagram-instafel.apk",
     "package_id": "com.instagram.android",
     "version_name": "407.0.0.55.243",
@@ -580,11 +570,21 @@
     "discoverium_file": "../discoverium/com.instagram.android__instagram-instafel.json"
   },
   {
+    "app_name": "Instagram",
+    "asset_name": "instagram-beta-arm64-v8a-piko.apk",
+    "package_id": "com.instagram.android",
+    "version_name": "456.0.0.53.78",
+    "sha256": "e6c2dc9bb33aa35d10834f9e58e264e2ef0cd724065f91223eb1856882881e34",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-beta-arm64-v8a-piko.apk",
+    "discoverium_file": "../discoverium/com.instagram.android__instagram-beta-arm64-v8a-piko.json"
+  },
+  {
     "app_name": "Instagram Clone",
     "asset_name": "instagram-arm64-v8a-beta-reseam.apk",
     "package_id": "com.instagram.android.clone",
     "version_name": "453.0.0.57.79",
-    "sha256": "5c00d4eaf0f82b9a3b865bfd2a12eefecaa9add17cd63b22122f714aa7ef5773",
+    "sha256": "d5e4b321ea723810c840949d235aa0d03730ba30946ed7c406ff701f84774137",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-beta-reseam.apk",
     "discoverium_file": "../discoverium/com.instagram.android.clone__instagram-arm64-v8a-beta-reseam.json"
@@ -594,7 +594,7 @@
     "asset_name": "instagram-arm64-v8a-reseam.apk",
     "package_id": "com.instagram.android.clone",
     "version_name": "453.0.0.57.79",
-    "sha256": "a4165d5c3e2614489ed4d7054c3213a25df2fa4440de8591b8838cb213da36f6",
+    "sha256": "ad517401d638c075fa26bcaeef38963693bae278f0c01dc180491bd37d587d58",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/instagram-arm64-v8a-reseam.apk",
     "discoverium_file": "../discoverium/com.instagram.android.clone__instagram-arm64-v8a-reseam.json"
@@ -621,16 +621,6 @@
   },
   {
     "app_name": "Messenger",
-    "asset_name": "messenger-arm64-v8a-beta-revanced.apk",
-    "package_id": "com.facebook.orca",
-    "version_name": "550.0.0.45.63",
-    "sha256": "dfcb1cab6fb883dfbd76857b6bc3d50d4d522c923683dcf9d7a127a1ddcd22c6",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-beta-revanced.apk",
-    "discoverium_file": "../discoverium/com.facebook.orca__messenger-arm64-v8a-beta-revanced.json"
-  },
-  {
-    "app_name": "Messenger",
     "asset_name": "messenger-arm64-v8a-beta-derevanced.apk",
     "package_id": "com.facebook.orca",
     "version_name": "586.0.0.55.92",
@@ -641,6 +631,26 @@
   },
   {
     "app_name": "Messenger",
+    "asset_name": "messenger-arm64-v8a-beta-revanced.apk",
+    "package_id": "com.facebook.orca",
+    "version_name": "550.0.0.45.63",
+    "sha256": "dfcb1cab6fb883dfbd76857b6bc3d50d4d522c923683dcf9d7a127a1ddcd22c6",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-beta-revanced.apk",
+    "discoverium_file": "../discoverium/com.facebook.orca__messenger-arm64-v8a-beta-revanced.json"
+  },
+  {
+    "app_name": "Messenger",
+    "asset_name": "messenger-arm64-v8a-beta-reseam.apk",
+    "package_id": "com.facebook.orca",
+    "version_name": "588.1.0.66.98",
+    "sha256": "95fb4fb67a7139c4337146c816297454a44a4b01142c06ca339727a20478d236",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-beta-reseam.apk",
+    "discoverium_file": "../discoverium/com.facebook.orca__messenger-arm64-v8a-beta-reseam.json"
+  },
+  {
+    "app_name": "Messenger",
     "asset_name": "messenger-arm64-v8a-derevanced.apk",
     "package_id": "com.facebook.orca",
     "version_name": "586.0.0.55.92",
@@ -648,26 +658,6 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-derevanced.apk",
     "discoverium_file": "../discoverium/com.facebook.orca__messenger-arm64-v8a-derevanced.json"
-  },
-  {
-    "app_name": "Messenger",
-    "asset_name": "messenger-armeabi-v7a-revanced.apk",
-    "package_id": "com.facebook.orca",
-    "version_name": "425.0.0.29.109",
-    "sha256": "439698d2a2d3676fcc8d6627f8d04e5d39c7857decf7529e4c2971b9318fecfd",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-armeabi-v7a-revanced.apk",
-    "discoverium_file": "../discoverium/com.facebook.orca__messenger-armeabi-v7a-revanced.json"
-  },
-  {
-    "app_name": "Messenger",
-    "asset_name": "messenger-arm64-v8a-beta-reseam.apk",
-    "package_id": "com.facebook.orca",
-    "version_name": "588.1.0.66.98",
-    "sha256": "0b5af3fd45c98fd2ce0bcc3908f05e86b906385b026831cb964e3c04d402fb99",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-beta-reseam.apk",
-    "discoverium_file": "../discoverium/com.facebook.orca__messenger-arm64-v8a-beta-reseam.json"
   },
   {
     "app_name": "Messenger",
@@ -691,33 +681,43 @@
   },
   {
     "app_name": "Messenger",
+    "asset_name": "messenger-armeabi-v7a-revanced.apk",
+    "package_id": "com.facebook.orca",
+    "version_name": "425.0.0.29.109",
+    "sha256": "439698d2a2d3676fcc8d6627f8d04e5d39c7857decf7529e4c2971b9318fecfd",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-armeabi-v7a-revanced.apk",
+    "discoverium_file": "../discoverium/com.facebook.orca__messenger-armeabi-v7a-revanced.json"
+  },
+  {
+    "app_name": "Messenger",
     "asset_name": "messenger-arm64-v8a-reseam.apk",
     "package_id": "com.facebook.orca",
     "version_name": "588.1.0.66.98",
-    "sha256": "73e39daefde0cc058424c53caba0cbd58ea5d62f73425268624c464d9b58a9f9",
+    "sha256": "5451e4babafe2a0f1bcb6c642e483649252b86a12f93d920633d40bf5bd26e1d",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/messenger-arm64-v8a-reseam.apk",
     "discoverium_file": "../discoverium/com.facebook.orca__messenger-arm64-v8a-reseam.json"
   },
   {
     "app_name": "Network Analyzer",
-    "asset_name": "network-analyzer-beta-hxreborn.apk",
-    "package_id": "net.techet.netanalyzerlite.an",
-    "version_name": "5.1",
-    "sha256": "4f5c7f8e019d060e3119ecfa1ebed654a500fa6d0011f961eca3d1b22aabeb52",
-    "play_store_url": "https://play.google.com/store/apps/details?id=net.techet.netanalyzerlite.an",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/network-analyzer-beta-hxreborn.apk",
-    "discoverium_file": "../discoverium/net.techet.netanalyzerlite.an__network-analyzer-beta-hxreborn.json"
-  },
-  {
-    "app_name": "Network Analyzer",
     "asset_name": "network-analyzer-hxreborn.apk",
     "package_id": "net.techet.netanalyzerlite.an",
     "version_name": "5.1",
-    "sha256": "4f5c7f8e019d060e3119ecfa1ebed654a500fa6d0011f961eca3d1b22aabeb52",
+    "sha256": "ba8d49913485d9d39b93e85f4ab6b58c1aaa2ce08632e7a0ffb3a010e7ab0617",
     "play_store_url": "https://play.google.com/store/apps/details?id=net.techet.netanalyzerlite.an",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/network-analyzer-hxreborn.apk",
     "discoverium_file": "../discoverium/net.techet.netanalyzerlite.an__network-analyzer-hxreborn.json"
+  },
+  {
+    "app_name": "Network Analyzer",
+    "asset_name": "network-analyzer-beta-hxreborn.apk",
+    "package_id": "net.techet.netanalyzerlite.an",
+    "version_name": "5.1",
+    "sha256": "ba8d49913485d9d39b93e85f4ab6b58c1aaa2ce08632e7a0ffb3a010e7ab0617",
+    "play_store_url": "https://play.google.com/store/apps/details?id=net.techet.netanalyzerlite.an",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/network-analyzer-beta-hxreborn.apk",
+    "discoverium_file": "../discoverium/net.techet.netanalyzerlite.an__network-analyzer-beta-hxreborn.json"
   },
   {
     "app_name": "Nova Launcher",
@@ -733,8 +733,8 @@
     "app_name": "Nova Launcher",
     "asset_name": "nova-launcher-beta-hyzor.apk",
     "package_id": "com.teslacoilsw.launcher",
-    "version_name": "90200 (9.0.2)",
-    "sha256": "a0b5fa41058ff9015626498cec33eb9c667d81020feda90400bc633fbb632265",
+    "version_name": "90500 (9.0.5)",
+    "sha256": "8ec8d934d2725c354dfa6d641b307cd94db333ba0723ea3941a55286617c3b0c",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/nova-launcher-beta-hyzor.apk",
     "discoverium_file": "../discoverium/com.teslacoilsw.launcher__nova-launcher-beta-hyzor.json"
@@ -743,8 +743,8 @@
     "app_name": "Nova Launcher",
     "asset_name": "nova-launcher-hyzor.apk",
     "package_id": "com.teslacoilsw.launcher",
-    "version_name": "90200 (9.0.2)",
-    "sha256": "a0b5fa41058ff9015626498cec33eb9c667d81020feda90400bc633fbb632265",
+    "version_name": "90500 (9.0.5)",
+    "sha256": "8ec8d934d2725c354dfa6d641b307cd94db333ba0723ea3941a55286617c3b0c",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/nova-launcher-hyzor.apk",
     "discoverium_file": "../discoverium/com.teslacoilsw.launcher__nova-launcher-hyzor.json"
@@ -761,16 +761,6 @@
   },
   {
     "app_name": "Photomath",
-    "asset_name": "photomath-beta-revanced.apk",
-    "package_id": "com.microblink.photomath",
-    "version_name": "8.47.0",
-    "sha256": "50dcb0b6ce3934b564d13b6110bc4ae543468686a8c226eab8a08c93ac556e71",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.microblink.photomath",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/photomath-beta-revanced.apk",
-    "discoverium_file": "../discoverium/com.microblink.photomath__photomath-beta-revanced.json"
-  },
-  {
-    "app_name": "Photomath",
     "asset_name": "photomath-beta-derevanced.apk",
     "package_id": "com.microblink.photomath",
     "version_name": "8.48.0",
@@ -778,6 +768,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.microblink.photomath",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/photomath-beta-derevanced.apk",
     "discoverium_file": "../discoverium/com.microblink.photomath__photomath-beta-derevanced.json"
+  },
+  {
+    "app_name": "Photomath",
+    "asset_name": "photomath-beta-revanced.apk",
+    "package_id": "com.microblink.photomath",
+    "version_name": "8.47.0",
+    "sha256": "50dcb0b6ce3934b564d13b6110bc4ae543468686a8c226eab8a08c93ac556e71",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.microblink.photomath",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/photomath-beta-revanced.apk",
+    "discoverium_file": "../discoverium/com.microblink.photomath__photomath-beta-revanced.json"
   },
   {
     "app_name": "Photomath",
@@ -811,6 +811,16 @@
   },
   {
     "app_name": "Photos",
+    "asset_name": "gg-photos-arm64-v8a-beta-revanced.apk",
+    "package_id": "app.revanced.android.photos",
+    "version_name": "7.64.0.874762840",
+    "sha256": "1d257c7d7ebe0bd658ebad253a280cf83db3c46a3c0936d67b91e31ffda3485f",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-beta-revanced.apk",
+    "discoverium_file": "../discoverium/app.revanced.android.photos__gg-photos-arm64-v8a-beta-revanced.json"
+  },
+  {
+    "app_name": "Photos",
     "asset_name": "gg-photos-arm64-v8a-revanced.apk",
     "package_id": "app.revanced.android.photos",
     "version_name": "7.67.0.885128921",
@@ -821,13 +831,13 @@
   },
   {
     "app_name": "Photos",
-    "asset_name": "gg-photos-arm64-v8a-beta-revanced.apk",
-    "package_id": "app.revanced.android.photos",
-    "version_name": "7.64.0.874762840",
-    "sha256": "1d257c7d7ebe0bd658ebad253a280cf83db3c46a3c0936d67b91e31ffda3485f",
+    "asset_name": "gg-photos-arm64-v8a-derevanced.apk",
+    "package_id": "app.morphe.android.apps.photos",
+    "version_name": "7.92.0.977185651",
+    "sha256": "5f33297ca64bc634e3f32ace23c51c700330f5c834d0bf951f7b407bbe124b76",
     "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-beta-revanced.apk",
-    "discoverium_file": "../discoverium/app.revanced.android.photos__gg-photos-arm64-v8a-beta-revanced.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-derevanced.apk",
+    "discoverium_file": "../discoverium/app.morphe.android.apps.photos__gg-photos-arm64-v8a-derevanced.json"
   },
   {
     "app_name": "Photos",
@@ -858,16 +868,6 @@
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-armeabi-v7a-revanced.apk",
     "discoverium_file": "../discoverium/app.revanced.android.photos__gg-photos-armeabi-v7a-revanced.json"
-  },
-  {
-    "app_name": "Photos",
-    "asset_name": "gg-photos-arm64-v8a-derevanced.apk",
-    "package_id": "app.morphe.android.apps.photos",
-    "version_name": "7.92.0.977185651",
-    "sha256": "5f33297ca64bc634e3f32ace23c51c700330f5c834d0bf951f7b407bbe124b76",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/gg-photos-arm64-v8a-derevanced.apk",
-    "discoverium_file": "../discoverium/app.morphe.android.apps.photos__gg-photos-arm64-v8a-derevanced.json"
   },
   {
     "app_name": "Photos",
@@ -911,6 +911,16 @@
   },
   {
     "app_name": "Pinterest",
+    "asset_name": "pinterest-beta-reseam.apk",
+    "package_id": "app.reseam.android.pinterest",
+    "version_name": "14.42.0",
+    "sha256": "d38a0197529e45f125e8f3d99ec739f88b0d5ffa6d74968c1e0232dc246afeb8",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pinterest-beta-reseam.apk",
+    "discoverium_file": "../discoverium/app.reseam.android.pinterest__pinterest-beta-reseam.json"
+  },
+  {
+    "app_name": "Pinterest",
     "asset_name": "pinterest-browzomje.apk",
     "package_id": "com.pinterest",
     "version_name": "14.46.0",
@@ -924,20 +934,10 @@
     "asset_name": "pinterest-reseam.apk",
     "package_id": "app.reseam.android.pinterest",
     "version_name": "14.42.0",
-    "sha256": "d76a81de6987bddd1b162454c17afd272b885ad0af93d873560db2623b94604c",
+    "sha256": "54853d4c0340ff70d6308e7c9013499691e39621ae5baa7f35f4c584bc7a4d98",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pinterest-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.pinterest__pinterest-reseam.json"
-  },
-  {
-    "app_name": "Pinterest",
-    "asset_name": "pinterest-beta-reseam.apk",
-    "package_id": "app.reseam.android.pinterest",
-    "version_name": "14.42.0",
-    "sha256": "fe82ed75d8a84afb93f63250b09de3973b088bfedc46889d64cbbb556c7224f0",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pinterest-beta-reseam.apk",
-    "discoverium_file": "../discoverium/app.reseam.android.pinterest__pinterest-beta-reseam.json"
   },
   {
     "app_name": "Pinterest",
@@ -961,16 +961,6 @@
   },
   {
     "app_name": "pixiv",
-    "asset_name": "pixiv-derevanced.apk",
-    "package_id": "jp.pxv.android",
-    "version_name": "6.202.1",
-    "sha256": "b85d59ebf91fd3f2d012ba6a58e6191e1b66de4d6f76f08133e952a27146b720",
-    "play_store_url": "https://play.google.com/store/apps/details?id=jp.pxv.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pixiv-derevanced.apk",
-    "discoverium_file": "../discoverium/jp.pxv.android__pixiv-derevanced.json"
-  },
-  {
-    "app_name": "pixiv",
     "asset_name": "pixiv-beta-revanced.apk",
     "package_id": "jp.pxv.android",
     "version_name": "6.141.1",
@@ -978,6 +968,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=jp.pxv.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pixiv-beta-revanced.apk",
     "discoverium_file": "../discoverium/jp.pxv.android__pixiv-beta-revanced.json"
+  },
+  {
+    "app_name": "pixiv",
+    "asset_name": "pixiv-derevanced.apk",
+    "package_id": "jp.pxv.android",
+    "version_name": "6.202.1",
+    "sha256": "b85d59ebf91fd3f2d012ba6a58e6191e1b66de4d6f76f08133e952a27146b720",
+    "play_store_url": "https://play.google.com/store/apps/details?id=jp.pxv.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/pixiv-derevanced.apk",
+    "discoverium_file": "../discoverium/jp.pxv.android__pixiv-derevanced.json"
   },
   {
     "app_name": "pixiv",
@@ -1021,16 +1021,6 @@
   },
   {
     "app_name": "Proton Mail",
-    "asset_name": "protonmail-beta-derevanced.apk",
-    "package_id": "ch.protonmail.android",
-    "version_name": "7.12.4",
-    "sha256": "41873b4842437e92a06ded12eada34a13012128c6d6188cee447a03b6d81b871",
-    "play_store_url": "https://play.google.com/store/apps/details?id=ch.protonmail.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonmail-beta-derevanced.apk",
-    "discoverium_file": "../discoverium/ch.protonmail.android__protonmail-beta-derevanced.json"
-  },
-  {
-    "app_name": "Proton Mail",
     "asset_name": "protonmail-derevanced.apk",
     "package_id": "ch.protonmail.android",
     "version_name": "7.12.4",
@@ -1038,6 +1028,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=ch.protonmail.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonmail-derevanced.apk",
     "discoverium_file": "../discoverium/ch.protonmail.android__protonmail-derevanced.json"
+  },
+  {
+    "app_name": "Proton Mail",
+    "asset_name": "protonmail-beta-derevanced.apk",
+    "package_id": "ch.protonmail.android",
+    "version_name": "7.12.4",
+    "sha256": "41873b4842437e92a06ded12eada34a13012128c6d6188cee447a03b6d81b871",
+    "play_store_url": "https://play.google.com/store/apps/details?id=ch.protonmail.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonmail-beta-derevanced.apk",
+    "discoverium_file": "../discoverium/ch.protonmail.android__protonmail-beta-derevanced.json"
   },
   {
     "app_name": "Proton VPN",
@@ -1061,13 +1061,13 @@
   },
   {
     "app_name": "Proton VPN",
-    "asset_name": "protonvpn-rushiranpise.apk",
+    "asset_name": "protonvpn-revanced.apk",
     "package_id": "ch.protonvpn.android",
-    "version_name": "5.19.78.0",
-    "sha256": "0f01a9f6d02669c09517ec04583ffe8a7f2acf333f6aac01d88e8f38b728b552",
+    "version_name": "5.16.88.0",
+    "sha256": "eb99a7feca251799032fb8dbb534ce050b14fb3554d4a60acb789ca124ba3bde",
     "play_store_url": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonvpn-rushiranpise.apk",
-    "discoverium_file": "../discoverium/ch.protonvpn.android__protonvpn-rushiranpise.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonvpn-revanced.apk",
+    "discoverium_file": "../discoverium/ch.protonvpn.android__protonvpn-revanced.json"
   },
   {
     "app_name": "Proton VPN",
@@ -1081,13 +1081,13 @@
   },
   {
     "app_name": "Proton VPN",
-    "asset_name": "protonvpn-revanced.apk",
+    "asset_name": "protonvpn-rushiranpise.apk",
     "package_id": "ch.protonvpn.android",
-    "version_name": "5.16.88.0",
-    "sha256": "eb99a7feca251799032fb8dbb534ce050b14fb3554d4a60acb789ca124ba3bde",
+    "version_name": "5.19.78.0",
+    "sha256": "0f01a9f6d02669c09517ec04583ffe8a7f2acf333f6aac01d88e8f38b728b552",
     "play_store_url": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonvpn-revanced.apk",
-    "discoverium_file": "../discoverium/ch.protonvpn.android__protonvpn-revanced.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/protonvpn-rushiranpise.apk",
+    "discoverium_file": "../discoverium/ch.protonvpn.android__protonvpn-rushiranpise.json"
   },
   {
     "app_name": "Psiphon Pro",
@@ -1121,16 +1121,6 @@
   },
   {
     "app_name": "RAR",
-    "asset_name": "rar-beta-revanced.apk",
-    "package_id": "com.rarlab.rar",
-    "version_name": "7.20.build131",
-    "sha256": "a7303292620b656ab8153810fb606a3a8aa6e51d4f4e7582feab4f320fa68e73",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.rarlab.rar",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/rar-beta-revanced.apk",
-    "discoverium_file": "../discoverium/com.rarlab.rar__rar-beta-revanced.json"
-  },
-  {
-    "app_name": "RAR",
     "asset_name": "rar-derevanced.apk",
     "package_id": "com.rarlab.rar",
     "version_name": "7.23.build134",
@@ -1138,6 +1128,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.rarlab.rar",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/rar-derevanced.apk",
     "discoverium_file": "../discoverium/com.rarlab.rar__rar-derevanced.json"
+  },
+  {
+    "app_name": "RAR",
+    "asset_name": "rar-beta-revanced.apk",
+    "package_id": "com.rarlab.rar",
+    "version_name": "7.20.build131",
+    "sha256": "a7303292620b656ab8153810fb606a3a8aa6e51d4f4e7582feab4f320fa68e73",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.rarlab.rar",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/rar-beta-revanced.apk",
+    "discoverium_file": "../discoverium/com.rarlab.rar__rar-beta-revanced.json"
   },
   {
     "app_name": "RAR",
@@ -1171,6 +1171,16 @@
   },
   {
     "app_name": "Reddit",
+    "asset_name": "reddit-arm64-v8a-beta-morphe.apk",
+    "package_id": "com.reddit.frontpage",
+    "version_name": "2026.49.0",
+    "sha256": "6562b12c32a9e9ba2b107d2ddead53cc17bf6d9d73d72e35711e9a7dff52e459",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-beta-morphe.apk",
+    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-beta-morphe.json"
+  },
+  {
+    "app_name": "Reddit",
     "asset_name": "reddit-arm64-v8a-beta-revanced-extended.apk",
     "package_id": "com.reddit.frontpage",
     "version_name": "2025.12.1",
@@ -1181,20 +1191,10 @@
   },
   {
     "app_name": "Reddit",
-    "asset_name": "reddit-arm64-v8a-beta-morphe.apk",
-    "package_id": "com.reddit.frontpage",
-    "version_name": "2026.49.0",
-    "sha256": "142a53c540d6bf41428e00041ded8e3b05edb727abb4380df674d09a0b884db2",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-beta-morphe.apk",
-    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-beta-morphe.json"
-  },
-  {
-    "app_name": "Reddit",
     "asset_name": "reddit-arm64-v8a-beta-reseam.apk",
     "package_id": "com.reddit.frontpage",
     "version_name": "2026.41.0",
-    "sha256": "a5b5193d5c9b293fa39f189b6a0ba2ce7481953f65781ddc8cd8978cabfc6ac5",
+    "sha256": "6e68260dbb8cb5be4af68e0b685f89cabb8faacc8a04e1e519fc050cfb8e8bbc",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-beta-reseam.apk",
     "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-beta-reseam.json"
@@ -1204,20 +1204,10 @@
     "asset_name": "reddit-arm64-v8a-reseam.apk",
     "package_id": "com.reddit.frontpage",
     "version_name": "2026.41.0",
-    "sha256": "c34dba938fbc55f18bccede08545c5a030fdd041525e9053161c5596d384d3b2",
+    "sha256": "effcde02294d673ce4641eb22167ec39ad891b7d21bfc32448bc9d558fe3d324",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-reseam.apk",
     "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-reseam.json"
-  },
-  {
-    "app_name": "Reddit",
-    "asset_name": "reddit-arm64-v8a-morphe.apk",
-    "package_id": "com.reddit.frontpage",
-    "version_name": "2026.40.0",
-    "sha256": "0ef972fe69c8109b596984bc6d2971425d80fbe80b456a16c1aff7aa161ed83b",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-morphe.apk",
-    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-morphe.json"
   },
   {
     "app_name": "Reddit",
@@ -1228,6 +1218,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-revanced-extended-arsclib.apk",
     "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-revanced-extended-arsclib.json"
+  },
+  {
+    "app_name": "Reddit",
+    "asset_name": "reddit-arm64-v8a-morphe.apk",
+    "package_id": "com.reddit.frontpage",
+    "version_name": "2026.40.0",
+    "sha256": "0ef972fe69c8109b596984bc6d2971425d80fbe80b456a16c1aff7aa161ed83b",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-morphe.apk",
+    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-morphe.json"
   },
   {
     "app_name": "Reddit",
@@ -1251,16 +1251,6 @@
   },
   {
     "app_name": "Reddit",
-    "asset_name": "reddit-arm64-v8a-revanced.apk",
-    "package_id": "com.reddit.frontpage",
-    "version_name": "2026.11.0",
-    "sha256": "522b402e8c1c70c8c2e1fa1c298362c5c05d45d61e2c40623c9d6cfb22f0bb2a",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-revanced.apk",
-    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-revanced.json"
-  },
-  {
-    "app_name": "Reddit",
     "asset_name": "reddit-beta-revanced-extended.apk",
     "package_id": "com.reddit.frontpage",
     "version_name": "2025.12.1",
@@ -1271,23 +1261,23 @@
   },
   {
     "app_name": "Reddit",
-    "asset_name": "reddit-beta-reseam.apk",
-    "package_id": "com.reddit.frontpage",
-    "version_name": "2026.41.0",
-    "sha256": "050dbc7999c79113c3ae444a979c714d9eb306abe1d0d550d1e95598960a9a70",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-beta-reseam.apk",
-    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-beta-reseam.json"
-  },
-  {
-    "app_name": "Reddit",
     "asset_name": "reddit-beta-morphe.apk",
     "package_id": "com.reddit.frontpage",
     "version_name": "2026.49.0",
-    "sha256": "a443c5651d4341e1528edae083adc5c1c2beeb3675fb2454d40b0cf56874499a",
+    "sha256": "9b31ba1dccfcaf43c67c2fdae7e33dd777a9770a5f755474ab6b49a647d7f59d",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-beta-morphe.apk",
     "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-beta-morphe.json"
+  },
+  {
+    "app_name": "Reddit",
+    "asset_name": "reddit-beta-reseam.apk",
+    "package_id": "com.reddit.frontpage",
+    "version_name": "2026.41.0",
+    "sha256": "283592b1ac9b2fdfc064908c948a8402cf7774134e5612c4a191181ff153f05c",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-beta-reseam.apk",
+    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-beta-reseam.json"
   },
   {
     "app_name": "Reddit",
@@ -1298,26 +1288,6 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-beta-revanced.apk",
     "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-beta-revanced.json"
-  },
-  {
-    "app_name": "Reddit",
-    "asset_name": "reddit-revanced-extended.apk",
-    "package_id": "com.reddit.frontpage",
-    "version_name": "2025.12.1",
-    "sha256": "1546590e47822158c0f8c7b68d42152540fa269538b2edde94bb3fd3865c125d",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-revanced-extended.apk",
-    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-revanced-extended.json"
-  },
-  {
-    "app_name": "Reddit",
-    "asset_name": "reddit-reseam.apk",
-    "package_id": "com.reddit.frontpage",
-    "version_name": "2026.41.0",
-    "sha256": "6bb8a493eefd304d668a3e3cc4eb00fc71bea16099feab76c53224944ea13cfe",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-reseam.apk",
-    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-reseam.json"
   },
   {
     "app_name": "Reddit",
@@ -1341,6 +1311,26 @@
   },
   {
     "app_name": "Reddit",
+    "asset_name": "reddit-arm64-v8a-revanced.apk",
+    "package_id": "com.reddit.frontpage",
+    "version_name": "2026.11.0",
+    "sha256": "522b402e8c1c70c8c2e1fa1c298362c5c05d45d61e2c40623c9d6cfb22f0bb2a",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-arm64-v8a-revanced.apk",
+    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-arm64-v8a-revanced.json"
+  },
+  {
+    "app_name": "Reddit",
+    "asset_name": "reddit-reseam.apk",
+    "package_id": "com.reddit.frontpage",
+    "version_name": "2026.41.0",
+    "sha256": "30fb8bcc04b376c172e1108c8ee7e2c5142047256b4a4abe5c7df4265bcc8cc4",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-reseam.apk",
+    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-reseam.json"
+  },
+  {
+    "app_name": "Reddit",
     "asset_name": "reddit-revanced.apk",
     "package_id": "com.reddit.frontpage",
     "version_name": "2026.11.0",
@@ -1348,6 +1338,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-revanced.apk",
     "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-revanced.json"
+  },
+  {
+    "app_name": "Reddit",
+    "asset_name": "reddit-revanced-extended.apk",
+    "package_id": "com.reddit.frontpage",
+    "version_name": "2025.12.1",
+    "sha256": "1546590e47822158c0f8c7b68d42152540fa269538b2edde94bb3fd3865c125d",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/reddit-revanced-extended.apk",
+    "discoverium_file": "../discoverium/com.reddit.frontpage__reddit-revanced-extended.json"
   },
   {
     "app_name": "ReVanced Extended",
@@ -1661,16 +1661,6 @@
   },
   {
     "app_name": "RVX Music",
-    "asset_name": "youtube-beta-music-arm64-v8a-revanced-extended.apk",
-    "package_id": "app.rvx.android.apps.youtube.music",
-    "version_name": "8.30.54",
-    "sha256": "a7c5e3420a3330ebe8c9159f0e738378b885881fa8589de845cf82ab49efa1d2",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-music-arm64-v8a-revanced-extended.apk",
-    "discoverium_file": "../discoverium/app.rvx.android.apps.youtube.music__youtube-beta-music-arm64-v8a-revanced-extended.json"
-  },
-  {
-    "app_name": "RVX Music",
     "asset_name": "youtube-beta-music-armeabi-v7a-revanced-extended.apk",
     "package_id": "app.rvx.android.apps.youtube.music",
     "version_name": "8.02.52",
@@ -1678,6 +1668,16 @@
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-music-armeabi-v7a-revanced-extended.apk",
     "discoverium_file": "../discoverium/app.rvx.android.apps.youtube.music__youtube-beta-music-armeabi-v7a-revanced-extended.json"
+  },
+  {
+    "app_name": "RVX Music",
+    "asset_name": "youtube-beta-music-arm64-v8a-revanced-extended.apk",
+    "package_id": "app.rvx.android.apps.youtube.music",
+    "version_name": "8.30.54",
+    "sha256": "a7c5e3420a3330ebe8c9159f0e738378b885881fa8589de845cf82ab49efa1d2",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-music-arm64-v8a-revanced-extended.apk",
+    "discoverium_file": "../discoverium/app.rvx.android.apps.youtube.music__youtube-beta-music-arm64-v8a-revanced-extended.json"
   },
   {
     "app_name": "RVX Music",
@@ -1764,7 +1764,7 @@
     "asset_name": "shazam-arm64-v8a-beta-heval99.apk",
     "package_id": "com.shazam.android",
     "version_name": "17.2.0-261126",
-    "sha256": "86f7c9135df49a2f3915ac003fc7be08dbdabecff5a4eb892308352a0b0f3d42",
+    "sha256": "c96ba36f683915f4b4dee4cd887da59cf05c7b965ae497016788a9a7056801c4",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.shazam.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/shazam-arm64-v8a-beta-heval99.apk",
     "discoverium_file": "../discoverium/com.shazam.android__shazam-arm64-v8a-beta-heval99.json"
@@ -1784,7 +1784,7 @@
     "asset_name": "showly-beta-hxreborn.apk",
     "package_id": "com.michaldrabik.showly2",
     "version_name": "3.72.0",
-    "sha256": "607fdbc256f0f463448855de57442fdaf92f6a15105a06bc04a09fc5feb04df6",
+    "sha256": "07ebb62c26d3f944d1f9dd85943dbf2808514473de032a775288aef3d3120884",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.michaldrabik.showly2",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/showly-beta-hxreborn.apk",
     "discoverium_file": "../discoverium/com.michaldrabik.showly2__showly-beta-hxreborn.json"
@@ -1794,7 +1794,7 @@
     "asset_name": "showly-hxreborn.apk",
     "package_id": "com.michaldrabik.showly2",
     "version_name": "3.72.0",
-    "sha256": "607fdbc256f0f463448855de57442fdaf92f6a15105a06bc04a09fc5feb04df6",
+    "sha256": "07ebb62c26d3f944d1f9dd85943dbf2808514473de032a775288aef3d3120884",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.michaldrabik.showly2",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/showly-hxreborn.apk",
     "discoverium_file": "../discoverium/com.michaldrabik.showly2__showly-hxreborn.json"
@@ -1814,7 +1814,7 @@
     "asset_name": "smart-life-amfakh.apk",
     "package_id": "com.tuya.smartlife",
     "version_name": "7.13.3",
-    "sha256": "8706f4ce48734232904cdf4eb9524982a540549ca665c10408540d7555762c54",
+    "sha256": "544bef00cf2419069b23943ed5b59f85e0631477408f25d4a90b992422d29af9",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.tuya.smartlife",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/smart-life-amfakh.apk",
     "discoverium_file": "../discoverium/com.tuya.smartlife__smart-life-amfakh.json"
@@ -1824,7 +1824,7 @@
     "asset_name": "smart-life-beta-amfakh.apk",
     "package_id": "com.tuya.smartlife",
     "version_name": "7.13.3",
-    "sha256": "8706f4ce48734232904cdf4eb9524982a540549ca665c10408540d7555762c54",
+    "sha256": "544bef00cf2419069b23943ed5b59f85e0631477408f25d4a90b992422d29af9",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.tuya.smartlife",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/smart-life-beta-amfakh.apk",
     "discoverium_file": "../discoverium/com.tuya.smartlife__smart-life-beta-amfakh.json"
@@ -1851,16 +1851,6 @@
   },
   {
     "app_name": "SoundCloud",
-    "asset_name": "soundcloud-arm64-v8a-beta-derevanced.apk",
-    "package_id": "com.soundcloud.android",
-    "version_name": "2026.11.27-release",
-    "sha256": "16727a945d5ad2d2cd8dd0d5f84d8c084b3a4263ef0a742e193df2fbe6fb6ffe",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-arm64-v8a-beta-derevanced.apk",
-    "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-arm64-v8a-beta-derevanced.json"
-  },
-  {
-    "app_name": "SoundCloud",
     "asset_name": "soundcloud-arm64-v8a-beta-revanced.apk",
     "package_id": "com.soundcloud.android",
     "version_name": "2026.02.20-release",
@@ -1868,6 +1858,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-arm64-v8a-beta-revanced.apk",
     "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-arm64-v8a-beta-revanced.json"
+  },
+  {
+    "app_name": "SoundCloud",
+    "asset_name": "soundcloud-arm64-v8a-beta-derevanced.apk",
+    "package_id": "com.soundcloud.android",
+    "version_name": "2026.11.27-release",
+    "sha256": "16727a945d5ad2d2cd8dd0d5f84d8c084b3a4263ef0a742e193df2fbe6fb6ffe",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-arm64-v8a-beta-derevanced.apk",
+    "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-arm64-v8a-beta-derevanced.json"
   },
   {
     "app_name": "SoundCloud",
@@ -1891,26 +1891,6 @@
   },
   {
     "app_name": "SoundCloud",
-    "asset_name": "soundcloud-beta-derevanced.apk",
-    "package_id": "com.soundcloud.android",
-    "version_name": "2026.11.27-release",
-    "sha256": "ba13377ad5fbac6e80860ae3029e98b1fd905ec1c935743a89154435934d6f38",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-beta-derevanced.apk",
-    "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-beta-derevanced.json"
-  },
-  {
-    "app_name": "SoundCloud",
-    "asset_name": "soundcloud-derevanced.apk",
-    "package_id": "com.soundcloud.android",
-    "version_name": "2026.11.20-release",
-    "sha256": "93432360dc1ca6b01b9f42252a3c223845bf81e35d61065110a70966abd734d9",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-derevanced.apk",
-    "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-derevanced.json"
-  },
-  {
-    "app_name": "SoundCloud",
     "asset_name": "soundcloud-beta-revanced.apk",
     "package_id": "com.soundcloud.android",
     "version_name": "2026.02.20-release",
@@ -1921,6 +1901,16 @@
   },
   {
     "app_name": "SoundCloud",
+    "asset_name": "soundcloud-beta-derevanced.apk",
+    "package_id": "com.soundcloud.android",
+    "version_name": "2026.11.27-release",
+    "sha256": "ba13377ad5fbac6e80860ae3029e98b1fd905ec1c935743a89154435934d6f38",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-beta-derevanced.apk",
+    "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-beta-derevanced.json"
+  },
+  {
+    "app_name": "SoundCloud",
     "asset_name": "soundcloud-hoo-dles.apk",
     "package_id": "com.soundcloud.android",
     "version_name": "2026.08.26-release",
@@ -1928,6 +1918,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-hoo-dles.apk",
     "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-hoo-dles.json"
+  },
+  {
+    "app_name": "SoundCloud",
+    "asset_name": "soundcloud-derevanced.apk",
+    "package_id": "com.soundcloud.android",
+    "version_name": "2026.11.20-release",
+    "sha256": "93432360dc1ca6b01b9f42252a3c223845bf81e35d61065110a70966abd734d9",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/soundcloud-derevanced.apk",
+    "discoverium_file": "../discoverium/com.soundcloud.android__soundcloud-derevanced.json"
   },
   {
     "app_name": "SoundCloud",
@@ -1951,16 +1951,6 @@
   },
   {
     "app_name": "Strava",
-    "asset_name": "strava-beta-arm64-v8a-revanced.apk",
-    "package_id": "com.strava",
-    "version_name": "452.10",
-    "sha256": "789efbce050ae57a7b10cb660673ecbf923800c84d3b02e0ac2515968740b9d7",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.strava",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/strava-beta-arm64-v8a-revanced.apk",
-    "discoverium_file": "../discoverium/com.strava__strava-beta-arm64-v8a-revanced.json"
-  },
-  {
-    "app_name": "Strava",
     "asset_name": "strava-arm64-v8a-revanced.apk",
     "package_id": "com.strava",
     "version_name": "455.11",
@@ -1968,6 +1958,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.strava",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/strava-arm64-v8a-revanced.apk",
     "discoverium_file": "../discoverium/com.strava__strava-arm64-v8a-revanced.json"
+  },
+  {
+    "app_name": "Strava",
+    "asset_name": "strava-beta-arm64-v8a-revanced.apk",
+    "package_id": "com.strava",
+    "version_name": "452.10",
+    "sha256": "789efbce050ae57a7b10cb660673ecbf923800c84d3b02e0ac2515968740b9d7",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.strava",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/strava-beta-arm64-v8a-revanced.apk",
+    "discoverium_file": "../discoverium/com.strava__strava-beta-arm64-v8a-revanced.json"
   },
   {
     "app_name": "Tasker",
@@ -1984,7 +1984,7 @@
     "asset_name": "telegram-beta-reseam.apk",
     "package_id": "org.telegram.messenger",
     "version_name": "12.10.6",
-    "sha256": "5a6e2738d6984d43eb78152021a35914bedf0b85b362fcd112014229a335475b",
+    "sha256": "25080c04ca9feecc24fdafb6d79f4b61cdd6d9c09a77afe5d5278594c2f6348f",
     "play_store_url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-beta-reseam.apk",
     "discoverium_file": "../discoverium/org.telegram.messenger__telegram-beta-reseam.json"
@@ -1994,7 +1994,7 @@
     "asset_name": "telegram-reseam.apk",
     "package_id": "org.telegram.messenger",
     "version_name": "12.10.6",
-    "sha256": "6419cc59e6418062e861e403bf10f869afbfb1e9dabadc27de12ee266113015a",
+    "sha256": "936d24787c2d363ffbf1de4d7d6cbc0aef8bb518643baa3f851ba7d798604a72",
     "play_store_url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-reseam.apk",
     "discoverium_file": "../discoverium/org.telegram.messenger__telegram-reseam.json"
@@ -2011,16 +2011,6 @@
   },
   {
     "app_name": "Telegram",
-    "asset_name": "telegram-web-version-revanced-experiments.apk",
-    "package_id": "org.telegram.messenger.web",
-    "version_name": "12.6.4",
-    "sha256": "9bf528aba256b9c676b74bd4a3a5d56a4fb6bc2e3e8f69fc77fc9abd1d795998",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-web-version-revanced-experiments.apk",
-    "discoverium_file": "../discoverium/org.telegram.messenger.web__telegram-web-version-revanced-experiments.json"
-  },
-  {
-    "app_name": "Telegram",
     "asset_name": "telegram-revanced-experiments.apk",
     "package_id": "org.telegram.messenger",
     "version_name": "12.6.4",
@@ -2028,6 +2018,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-revanced-experiments.apk",
     "discoverium_file": "../discoverium/org.telegram.messenger__telegram-revanced-experiments.json"
+  },
+  {
+    "app_name": "Telegram",
+    "asset_name": "telegram-web-version-revanced-experiments.apk",
+    "package_id": "org.telegram.messenger.web",
+    "version_name": "12.6.4",
+    "sha256": "9bf528aba256b9c676b74bd4a3a5d56a4fb6bc2e3e8f69fc77fc9abd1d795998",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/telegram-web-version-revanced-experiments.apk",
+    "discoverium_file": "../discoverium/org.telegram.messenger.web__telegram-web-version-revanced-experiments.json"
   },
   {
     "app_name": "TeraBox",
@@ -2054,30 +2054,20 @@
     "asset_name": "threads-arm64-v8a-beta-reseam.apk",
     "package_id": "com.instagram.barcelona",
     "version_name": "453.0.0.56.79",
-    "sha256": "de4ef386215b23e163f171792b105ab38f26f7ec519b5aec9d3328a938925e0c",
+    "sha256": "3889110d49eb760c6648266c3763b798fd218dae09cc0c9207223e05e48161c3",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-beta-reseam.apk",
     "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-beta-reseam.json"
   },
   {
     "app_name": "Threads",
-    "asset_name": "threads-arm64-v8a-derevanced.apk",
+    "asset_name": "threads-arm64-v8a-reseam.apk",
     "package_id": "com.instagram.barcelona",
-    "version_name": "457.0.0.57.74",
-    "sha256": "077b9ef918da438d4a1b7fe31cc48987a4618e53b5204a8e5e2d603b24fcfe92",
+    "version_name": "453.0.0.56.79",
+    "sha256": "1635084455521198fa36c3b397ec5db57cddc2c47d50ac963e0e744e4289f809",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-derevanced.apk",
-    "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-derevanced.json"
-  },
-  {
-    "app_name": "Threads",
-    "asset_name": "threads-arm64-v8a-revanced.apk",
-    "package_id": "com.instagram.barcelona",
-    "version_name": "382.0.0.51.85",
-    "sha256": "29151e0a514ca69f1b10780aa7b4141a8bd23cdb8c8db09b300f710a752d6d1d",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-revanced.apk",
-    "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-revanced.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-reseam.apk",
+    "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-reseam.json"
   },
   {
     "app_name": "Threads",
@@ -2091,6 +2081,26 @@
   },
   {
     "app_name": "Threads",
+    "asset_name": "threads-arm64-v8a-revanced.apk",
+    "package_id": "com.instagram.barcelona",
+    "version_name": "382.0.0.51.85",
+    "sha256": "29151e0a514ca69f1b10780aa7b4141a8bd23cdb8c8db09b300f710a752d6d1d",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-revanced.apk",
+    "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-revanced.json"
+  },
+  {
+    "app_name": "Threads",
+    "asset_name": "threads-arm64-v8a-derevanced.apk",
+    "package_id": "com.instagram.barcelona",
+    "version_name": "457.0.0.57.74",
+    "sha256": "077b9ef918da438d4a1b7fe31cc48987a4618e53b5204a8e5e2d603b24fcfe92",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-derevanced.apk",
+    "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-derevanced.json"
+  },
+  {
+    "app_name": "Threads",
     "asset_name": "threads-beta-arm64-v8a-revanced.apk",
     "package_id": "com.instagram.barcelona",
     "version_name": "382.0.0.51.85",
@@ -2098,16 +2108,6 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-beta-arm64-v8a-revanced.apk",
     "discoverium_file": "../discoverium/com.instagram.barcelona__threads-beta-arm64-v8a-revanced.json"
-  },
-  {
-    "app_name": "Threads",
-    "asset_name": "threads-arm64-v8a-reseam.apk",
-    "package_id": "com.instagram.barcelona",
-    "version_name": "453.0.0.56.79",
-    "sha256": "ce4b73f61e78583db76fd27d916933382cf91608836241dfbb7b15d96c3c3d0c",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/threads-arm64-v8a-reseam.apk",
-    "discoverium_file": "../discoverium/com.instagram.barcelona__threads-arm64-v8a-reseam.json"
   },
   {
     "app_name": "TickTick",
@@ -2151,13 +2151,13 @@
   },
   {
     "app_name": "TikTok",
-    "asset_name": "tiktok-asia-beta-derevanced.apk",
+    "asset_name": "tiktok-asian-gnadgnaoh.apk",
     "package_id": "com.ss.android.ugc.trill",
     "version_name": "46.9.3",
-    "sha256": "81c5b7052014857bbe2f44a944531597993b454f56a3a8de463de3c3f81fe735",
+    "sha256": "cb508947f02699df223073acffb576349d9fed47a69191d5631cb92301c9f74f",
     "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-asia-beta-derevanced.apk",
-    "discoverium_file": "../discoverium/com.ss.android.ugc.trill__tiktok-asia-beta-derevanced.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-asian-gnadgnaoh.apk",
+    "discoverium_file": "../discoverium/com.ss.android.ugc.trill__tiktok-asian-gnadgnaoh.json"
   },
   {
     "app_name": "TikTok",
@@ -2171,13 +2171,13 @@
   },
   {
     "app_name": "TikTok",
-    "asset_name": "tiktok-asian-gnadgnaoh.apk",
+    "asset_name": "tiktok-asia-beta-derevanced.apk",
     "package_id": "com.ss.android.ugc.trill",
     "version_name": "46.9.3",
-    "sha256": "cb508947f02699df223073acffb576349d9fed47a69191d5631cb92301c9f74f",
+    "sha256": "81c5b7052014857bbe2f44a944531597993b454f56a3a8de463de3c3f81fe735",
     "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-asian-gnadgnaoh.apk",
-    "discoverium_file": "../discoverium/com.ss.android.ugc.trill__tiktok-asian-gnadgnaoh.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-asia-beta-derevanced.apk",
+    "discoverium_file": "../discoverium/com.ss.android.ugc.trill__tiktok-asia-beta-derevanced.json"
   },
   {
     "app_name": "TikTok",
@@ -2204,7 +2204,7 @@
     "asset_name": "tiktok-beta-reseam.apk",
     "package_id": "com.zhiliaoapp.musically",
     "version_name": "47.1.4",
-    "sha256": "02196a8fc4d67c91579e819d2e1192373057e8410b35f9730e3ecdd6c1c0de85",
+    "sha256": "1e6d6e83c5686a07bef09027b6fd8c0fee5a9dfb60eb60ed930cf9a649a07d37",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-beta-reseam.apk",
     "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-beta-reseam.json"
@@ -2221,16 +2221,6 @@
   },
   {
     "app_name": "TikTok",
-    "asset_name": "tiktok-gnadgnaoh.apk",
-    "package_id": "com.zhiliaoapp.musically",
-    "version_name": "47.7.3",
-    "sha256": "57cbfc74f934fe4c26e97bb0b0aedcf41c97841b83b83dda887cbcc5983d2415",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-gnadgnaoh.apk",
-    "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-gnadgnaoh.json"
-  },
-  {
-    "app_name": "TikTok",
     "asset_name": "tiktok-derevanced.apk",
     "package_id": "com.zhiliaoapp.musically",
     "version_name": "48.0.4",
@@ -2238,6 +2228,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-derevanced.apk",
     "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-derevanced.json"
+  },
+  {
+    "app_name": "TikTok",
+    "asset_name": "tiktok-gnadgnaoh.apk",
+    "package_id": "com.zhiliaoapp.musically",
+    "version_name": "47.7.3",
+    "sha256": "57cbfc74f934fe4c26e97bb0b0aedcf41c97841b83b83dda887cbcc5983d2415",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-gnadgnaoh.apk",
+    "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-gnadgnaoh.json"
   },
   {
     "app_name": "TikTok",
@@ -2251,6 +2251,16 @@
   },
   {
     "app_name": "TikTok",
+    "asset_name": "tiktok-reseam.apk",
+    "package_id": "com.zhiliaoapp.musically",
+    "version_name": "47.1.4",
+    "sha256": "98204d95aa80167b9a695e3553efb128baeb026cbb770a5b576993b5a23d5074",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-reseam.apk",
+    "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-reseam.json"
+  },
+  {
+    "app_name": "TikTok",
     "asset_name": "tiktok-revanced.apk",
     "package_id": "com.zhiliaoapp.musically",
     "version_name": "36.5.4",
@@ -2258,16 +2268,6 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-revanced.apk",
     "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-revanced.json"
-  },
-  {
-    "app_name": "TikTok",
-    "asset_name": "tiktok-reseam.apk",
-    "package_id": "com.zhiliaoapp.musically",
-    "version_name": "47.1.4",
-    "sha256": "0c6ec1c87ac00a7484ba1db76442809152cdd35dba3948b857743471ce8afc44",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tiktok-reseam.apk",
-    "discoverium_file": "../discoverium/com.zhiliaoapp.musically__tiktok-reseam.json"
   },
   {
     "app_name": "Trakt",
@@ -2291,16 +2291,6 @@
   },
   {
     "app_name": "Truecaller",
-    "asset_name": "truecaller-arm64-v8a-beta-heval99.apk",
-    "package_id": "com.truecaller",
-    "version_name": "26.46.7",
-    "sha256": "27c3cefb9b6d164f5955e60a6a8f92d0ff19f6b04a11cb33ff008acdaaaffbd2",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.truecaller",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/truecaller-arm64-v8a-beta-heval99.apk",
-    "discoverium_file": "../discoverium/com.truecaller__truecaller-arm64-v8a-beta-heval99.json"
-  },
-  {
-    "app_name": "Truecaller",
     "asset_name": "truecaller-arm64-v8a-beta-bufferk.apk",
     "package_id": "com.truecaller",
     "version_name": "26.10.6",
@@ -2318,6 +2308,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.truecaller",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/truecaller-arm64-v8a-bufferk.apk",
     "discoverium_file": "../discoverium/com.truecaller__truecaller-arm64-v8a-bufferk.json"
+  },
+  {
+    "app_name": "Truecaller",
+    "asset_name": "truecaller-arm64-v8a-beta-heval99.apk",
+    "package_id": "com.truecaller",
+    "version_name": "26.46.7",
+    "sha256": "4af727ea051fc3dacf64cd83d1cc2d8de84b6144372b27fcfc3e2693e4a0e00d",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.truecaller",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/truecaller-arm64-v8a-beta-heval99.apk",
+    "discoverium_file": "../discoverium/com.truecaller__truecaller-arm64-v8a-beta-heval99.json"
   },
   {
     "app_name": "Truecaller",
@@ -2361,16 +2361,6 @@
   },
   {
     "app_name": "Tumblr",
-    "asset_name": "tumblr-arm64-v8a-beta-revanced.apk",
-    "package_id": "com.tumblr",
-    "version_name": "43.2.0.110",
-    "sha256": "07a02ee30d419ff9445875fab3b0ee1105511f2a3532b80408fb1e98a48c15c4",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-arm64-v8a-beta-revanced.apk",
-    "discoverium_file": "../discoverium/com.tumblr__tumblr-arm64-v8a-beta-revanced.json"
-  },
-  {
-    "app_name": "Tumblr",
     "asset_name": "tumblr-arm64-v8a-derevanced.apk",
     "package_id": "com.tumblr",
     "version_name": "47.3.0.110",
@@ -2381,6 +2371,16 @@
   },
   {
     "app_name": "Tumblr",
+    "asset_name": "tumblr-arm64-v8a-beta-revanced.apk",
+    "package_id": "com.tumblr",
+    "version_name": "43.2.0.110",
+    "sha256": "07a02ee30d419ff9445875fab3b0ee1105511f2a3532b80408fb1e98a48c15c4",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-arm64-v8a-beta-revanced.apk",
+    "discoverium_file": "../discoverium/com.tumblr__tumblr-arm64-v8a-beta-revanced.json"
+  },
+  {
+    "app_name": "Tumblr",
     "asset_name": "tumblr-arm64-v8a-revanced.apk",
     "package_id": "com.tumblr",
     "version_name": "43.7.0.109",
@@ -2388,26 +2388,6 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-arm64-v8a-revanced.apk",
     "discoverium_file": "../discoverium/com.tumblr__tumblr-arm64-v8a-revanced.json"
-  },
-  {
-    "app_name": "Tumblr",
-    "asset_name": "tumblr-beta-arandomhooman.apk",
-    "package_id": "com.tumblr",
-    "version_name": "45.8.0.110",
-    "sha256": "37153af8412ee9c8a24c2f55334f701917e5f221325619a140b05334e1bd8ecf",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-beta-arandomhooman.apk",
-    "discoverium_file": "../discoverium/com.tumblr__tumblr-beta-arandomhooman.json"
-  },
-  {
-    "app_name": "Tumblr",
-    "asset_name": "tumblr-revanced.apk",
-    "package_id": "com.tumblr",
-    "version_name": "43.7.0.109",
-    "sha256": "57aef94d758251442a14e86e1231507d162df0855f10f5278e50552e91bd4842",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-revanced.apk",
-    "discoverium_file": "../discoverium/com.tumblr__tumblr-revanced.json"
   },
   {
     "app_name": "Tumblr",
@@ -2440,6 +2420,26 @@
     "discoverium_file": "../discoverium/com.tumblr__tumblr-derevanced.json"
   },
   {
+    "app_name": "Tumblr",
+    "asset_name": "tumblr-revanced.apk",
+    "package_id": "com.tumblr",
+    "version_name": "43.7.0.109",
+    "sha256": "57aef94d758251442a14e86e1231507d162df0855f10f5278e50552e91bd4842",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-revanced.apk",
+    "discoverium_file": "../discoverium/com.tumblr__tumblr-revanced.json"
+  },
+  {
+    "app_name": "Tumblr",
+    "asset_name": "tumblr-beta-arandomhooman.apk",
+    "package_id": "com.tumblr",
+    "version_name": "45.8.0.110",
+    "sha256": "37153af8412ee9c8a24c2f55334f701917e5f221325619a140b05334e1bd8ecf",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.tumblr",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/tumblr-beta-arandomhooman.apk",
+    "discoverium_file": "../discoverium/com.tumblr__tumblr-beta-arandomhooman.json"
+  },
+  {
     "app_name": "tvQuickActions Pro",
     "asset_name": "tvquickactions-pro-6zev.apk",
     "package_id": "dev.vodik7.tvquickactions",
@@ -2461,13 +2461,13 @@
   },
   {
     "app_name": "Twitch",
-    "asset_name": "twitch-arm64-v8a-beta-derevanced.apk",
+    "asset_name": "twitch-arm64-v8a-beta-reseam.apk",
     "package_id": "tv.twitch.android.app",
-    "version_name": "32.3.0",
-    "sha256": "ac674fc51ef29033a1de8bab53888fc4a4179eafd5db22f96b772234ab9a0565",
+    "version_name": "32.2.0",
+    "sha256": "aec291b42498c3188d49b3c800d7a9e09d402499c9343379c73cfff716a39824",
     "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-beta-derevanced.apk",
-    "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-beta-derevanced.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-beta-reseam.apk",
+    "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-beta-reseam.json"
   },
   {
     "app_name": "Twitch",
@@ -2481,13 +2481,23 @@
   },
   {
     "app_name": "Twitch",
-    "asset_name": "twitch-arm64-v8a-beta-reseam.apk",
+    "asset_name": "twitch-arm64-v8a-reseam.apk",
     "package_id": "tv.twitch.android.app",
     "version_name": "32.2.0",
-    "sha256": "a7c0e628be7b5d1044612fffffa0ce059e0dc74b4f9c5c97fcb6e72e77908977",
+    "sha256": "bcd160635b8ecc2e71b38d96eeedd236f09b57cf18ac4df12ae5cd19b730eb13",
     "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-beta-reseam.apk",
-    "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-beta-reseam.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-reseam.apk",
+    "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-reseam.json"
+  },
+  {
+    "app_name": "Twitch",
+    "asset_name": "twitch-arm64-v8a-beta-derevanced.apk",
+    "package_id": "tv.twitch.android.app",
+    "version_name": "32.3.0",
+    "sha256": "ac674fc51ef29033a1de8bab53888fc4a4179eafd5db22f96b772234ab9a0565",
+    "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-beta-derevanced.apk",
+    "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-beta-derevanced.json"
   },
   {
     "app_name": "Twitch",
@@ -2498,16 +2508,6 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-derevanced.apk",
     "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-derevanced.json"
-  },
-  {
-    "app_name": "Twitch",
-    "asset_name": "twitch-arm64-v8a-reseam.apk",
-    "package_id": "tv.twitch.android.app",
-    "version_name": "32.2.0",
-    "sha256": "f021cd5cb49e9924f546d05478c239d2e3b98e7bdc2a4e0da9c9776bd2754da6",
-    "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-arm64-v8a-reseam.apk",
-    "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-arm64-v8a-reseam.json"
   },
   {
     "app_name": "Twitch",
@@ -2554,7 +2554,7 @@
     "asset_name": "twitch-beta-reseam.apk",
     "package_id": "tv.twitch.android.app",
     "version_name": "32.2.0",
-    "sha256": "a6a5951c725f406983f7a2e88e49c31755bed12555d5950971e2a52630dbd354",
+    "sha256": "dff720652a652c55e361b95c2091c2540f46d9e9a11f68e9c7a403d1e7df816d",
     "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-beta-reseam.apk",
     "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-beta-reseam.json"
@@ -2584,7 +2584,7 @@
     "asset_name": "twitch-reseam.apk",
     "package_id": "tv.twitch.android.app",
     "version_name": "32.2.0",
-    "sha256": "a3d0e5b7d8648b81395900c4845f240ffae06623024e8536efda8bdaf53dc85d",
+    "sha256": "d7f5a26a71683f3dd40c2f3bd776596ee966a22fd980686a12a84edb30450166",
     "play_store_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitch-reseam.apk",
     "discoverium_file": "../discoverium/tv.twitch.android.app__twitch-reseam.json"
@@ -2611,16 +2611,6 @@
   },
   {
     "app_name": "Viber",
-    "asset_name": "viber-beta-derevanced.apk",
-    "package_id": "com.viber.voip",
-    "version_name": "26.1.2.0",
-    "sha256": "e5e96b15f2c69631696d87ac6f440740664b77a388a41f3ce228d67ea32c277c",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.viber.voip",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/viber-beta-derevanced.apk",
-    "discoverium_file": "../discoverium/com.viber.voip__viber-beta-derevanced.json"
-  },
-  {
-    "app_name": "Viber",
     "asset_name": "viber-beta-revanced.apk",
     "package_id": "com.viber.voip",
     "version_name": "26.1.2.0",
@@ -2641,6 +2631,16 @@
   },
   {
     "app_name": "Viber",
+    "asset_name": "viber-beta-derevanced.apk",
+    "package_id": "com.viber.voip",
+    "version_name": "26.1.2.0",
+    "sha256": "e5e96b15f2c69631696d87ac6f440740664b77a388a41f3ce228d67ea32c277c",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.viber.voip",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/viber-beta-derevanced.apk",
+    "discoverium_file": "../discoverium/com.viber.voip__viber-beta-derevanced.json"
+  },
+  {
+    "app_name": "Viber",
     "asset_name": "viber-revanced.apk",
     "package_id": "com.viber.voip",
     "version_name": "26.1.2.0",
@@ -2654,7 +2654,7 @@
     "asset_name": "waze-arm64-v8a-forsigh.apk",
     "package_id": "com.waze",
     "version_name": "5.29.0.0",
-    "sha256": "2b87e113ec6bb1c753d41fb0a23b6526fe6ca0bb6bb8efff4287b6f4438bdde6",
+    "sha256": "f86011d00622f892ceff2dd8026983b7a209a1404aadc880488ac2b645449e37",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.waze",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/waze-arm64-v8a-forsigh.apk",
     "discoverium_file": "../discoverium/com.waze__waze-arm64-v8a-forsigh.json"
@@ -2681,16 +2681,6 @@
   },
   {
     "app_name": "WhatsApp",
-    "asset_name": "whatsapp-arm64-v8a-beta-mightymich.apk",
-    "package_id": "com.whatsapp",
-    "version_name": "2.26.47.82",
-    "sha256": "3295e71735b1ef081a4eff3ae3206bee4bb5c8aad7349b0f26b4c0311babd36c",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.whatsapp",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/whatsapp-arm64-v8a-beta-mightymich.apk",
-    "discoverium_file": "../discoverium/com.whatsapp__whatsapp-arm64-v8a-beta-mightymich.json"
-  },
-  {
-    "app_name": "WhatsApp",
     "asset_name": "whatsapp-arm64-v8a-mightymich.apk",
     "package_id": "com.whatsapp",
     "version_name": "2.26.47.82",
@@ -2698,6 +2688,16 @@
     "play_store_url": "https://play.google.com/store/apps/details?id=com.whatsapp",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/whatsapp-arm64-v8a-mightymich.apk",
     "discoverium_file": "../discoverium/com.whatsapp__whatsapp-arm64-v8a-mightymich.json"
+  },
+  {
+    "app_name": "WhatsApp",
+    "asset_name": "whatsapp-arm64-v8a-beta-mightymich.apk",
+    "package_id": "com.whatsapp",
+    "version_name": "2.26.47.82",
+    "sha256": "3295e71735b1ef081a4eff3ae3206bee4bb5c8aad7349b0f26b4c0311babd36c",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.whatsapp",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/whatsapp-arm64-v8a-beta-mightymich.apk",
+    "discoverium_file": "../discoverium/com.whatsapp__whatsapp-arm64-v8a-beta-mightymich.json"
   },
   {
     "app_name": "Windscribe",
@@ -2751,6 +2751,16 @@
   },
   {
     "app_name": "X",
+    "asset_name": "twitter-beta-reseam.apk",
+    "package_id": "com.twitter.android",
+    "version_name": "12.46.1-prod.01",
+    "sha256": "e47aaa13bdd2b67fe19d70d59045497e1ae8b15ce86cd82db258b2e34368a175",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-beta-reseam.apk",
+    "discoverium_file": "../discoverium/com.twitter.android__twitter-beta-reseam.json"
+  },
+  {
+    "app_name": "X",
     "asset_name": "twitter-piko-newx.apk",
     "package_id": "com.twitter.android",
     "version_name": "12.41.0-prod.01",
@@ -2764,20 +2774,10 @@
     "asset_name": "twitter-beta-piko.apk",
     "package_id": "com.twitter.android",
     "version_name": "12.48.1-prod.01",
-    "sha256": "88ed318d1f4bea33f410b1b040844d9bbfe25e63cf14bf0c029ad73feb0e3d55",
+    "sha256": "67c02f2e6efe49e42fc8326c0aa1cf992df6fb844bae83d13eeb700af775f1dc",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-beta-piko.apk",
     "discoverium_file": "../discoverium/com.twitter.android__twitter-beta-piko.json"
-  },
-  {
-    "app_name": "X",
-    "asset_name": "twitter-beta-reseam.apk",
-    "package_id": "com.twitter.android",
-    "version_name": "12.46.1-prod.01",
-    "sha256": "7f2185c3f147e90edf61d3cf88b9a8375bdabc25e6f59385f5d3de38529a3bfa",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-beta-reseam.apk",
-    "discoverium_file": "../discoverium/com.twitter.android__twitter-beta-reseam.json"
   },
   {
     "app_name": "X",
@@ -2791,10 +2791,20 @@
   },
   {
     "app_name": "X",
+    "asset_name": "twitter-stable-piko.apk",
+    "package_id": "com.twitter.android",
+    "version_name": "12.48.1-prod.01",
+    "sha256": "67c02f2e6efe49e42fc8326c0aa1cf992df6fb844bae83d13eeb700af775f1dc",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-stable-piko.apk",
+    "discoverium_file": "../discoverium/com.twitter.android__twitter-stable-piko.json"
+  },
+  {
+    "app_name": "X",
     "asset_name": "twitter-reseam.apk",
     "package_id": "com.twitter.android",
     "version_name": "12.46.1-prod.01",
-    "sha256": "82b6a9bbc4760442fbe9dbdecafdbac879921e260990be3130dae01e741b5327",
+    "sha256": "a30e167bb5514461512fd558c6f2e59d5896956611d658bc67e58b426e8193e0",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-reseam.apk",
     "discoverium_file": "../discoverium/com.twitter.android__twitter-reseam.json"
@@ -2810,21 +2820,11 @@
     "discoverium_file": "../discoverium/com.twitter.android__twitter-piko-x-shim.json"
   },
   {
-    "app_name": "X",
-    "asset_name": "twitter-stable-piko.apk",
-    "package_id": "com.twitter.android",
-    "version_name": "12.19.1-release.0",
-    "sha256": "f470b232c405d059bc31ded4200fceb2deb4aebb33e4729a02d454e137e00438",
-    "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/twitter-stable-piko.apk",
-    "discoverium_file": "../discoverium/com.twitter.android__twitter-stable-piko.json"
-  },
-  {
     "app_name": "YouTube",
     "asset_name": "youtube-arm64-v8a-beta-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "99773ae7001610e517d932a4cc054643750da73ff6e09552b39e83bd8720dab4",
+    "sha256": "4fccd64ceabc5b12bb5d5c5d9729b9020ae0ca6504eeab23e4dbe07554cc0e59",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-beta-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-arm64-v8a-beta-lavinhoque33.json"
@@ -2834,7 +2834,7 @@
     "asset_name": "youtube-arm64-v8a-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "549997ee8aee7a70e8038316e02fce2659b54bfd81fe4ab260308dfe0447edf9",
+    "sha256": "b71f944833dca442a9ecc090b9405f28d549c8f3bcf624dcec8247f28d1835ff",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-arm64-v8a-lavinhoque33.json"
@@ -2844,7 +2844,7 @@
     "asset_name": "youtube-armeabi-v7a-beta-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "76c8459f0c686d40ffe3080451b6eab65af3343e846b3ee98c2d264f40af55fa",
+    "sha256": "eade4a9f52345e99bbae7322264055826d56b8a63aa4166b586c9d5df1f1f9f8",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-beta-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-armeabi-v7a-beta-lavinhoque33.json"
@@ -2854,7 +2854,7 @@
     "asset_name": "youtube-armeabi-v7a-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "d41f42784bd5e5b1c3ee7b03ca3e4a592de4ac6c1175d3d4c7bdf1582daf0db6",
+    "sha256": "9351c5e117500d58f5a408c5ee0a632f49e6cace10f6bfe6c9fc5d419d896132",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-armeabi-v7a-lavinhoque33.json"
@@ -2894,7 +2894,7 @@
     "asset_name": "youtube-beta-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "e4cb1ee8c431456affa7adb1739aa99a38e649494666d550e2aeee761811ad39",
+    "sha256": "5a4f6b661ced6d79802aa725fb46b2d7698e4afc0a868bbad2b7d6034951e5e8",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-beta-lavinhoque33.json"
@@ -2924,7 +2924,7 @@
     "asset_name": "youtube-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "c7c4fabf85f79e8a4992dc86648569178d90e1913083596d4f6bd20e2d0484f2",
+    "sha256": "51f6ef613e2a6b4afc66fc7253ab5ff41e30a63108b2db54ce788bc2d4394336",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-lavinhoque33.json"
@@ -2961,16 +2961,6 @@
   },
   {
     "app_name": "YouTube",
-    "asset_name": "youtube-stable-armeabi-v7a-anddea.apk",
-    "package_id": "anddea.youtube",
-    "version_name": "21.39.525",
-    "sha256": "388187ac1935dfa81c42a61d88757a8edea1bd804dfe191e38f37c4dda07018b",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-stable-armeabi-v7a-anddea.apk",
-    "discoverium_file": "../discoverium/anddea.youtube__youtube-stable-armeabi-v7a-anddea.json"
-  },
-  {
-    "app_name": "YouTube",
     "asset_name": "youtube-stable-x86-anddea.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
@@ -3004,7 +2994,7 @@
     "asset_name": "youtube-x86-beta-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "90b61870af4cbac2085bfaced39c0f627a4b68e04dd08cd5ca575a5e677fe8d5",
+    "sha256": "2f7d7bfa553fdd20df2d4a334aa640e3a5a460bdca4914ef9b4df9fa1b7c043d",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-beta-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-x86-beta-lavinhoque33.json"
@@ -3014,17 +3004,27 @@
     "asset_name": "youtube-x86-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "5d7da0944ba2884ed8d5112203c58291b03c8b62f53850d311d0c4934e7fe990",
+    "sha256": "12af6e7c097c55d7b27f228065e812303f973b41075c80a867d276b7277660e7",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-x86-lavinhoque33.json"
   },
   {
     "app_name": "YouTube",
+    "asset_name": "youtube-stable-armeabi-v7a-anddea.apk",
+    "package_id": "anddea.youtube",
+    "version_name": "21.39.525",
+    "sha256": "388187ac1935dfa81c42a61d88757a8edea1bd804dfe191e38f37c4dda07018b",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-stable-armeabi-v7a-anddea.apk",
+    "discoverium_file": "../discoverium/anddea.youtube__youtube-stable-armeabi-v7a-anddea.json"
+  },
+  {
+    "app_name": "YouTube",
     "asset_name": "youtube-x86_64-beta-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "e4abefb8d42bab27558cbd2871a929be5902708ecdce0e1a887dac0392af568e",
+    "sha256": "ac1cc266e0a332e4e4438fa082000a195790cccb75c5bfbbec22762ad1598e3e",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-beta-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-x86_64-beta-lavinhoque33.json"
@@ -3034,7 +3034,7 @@
     "asset_name": "youtube-x86_64-lavinhoque33.apk",
     "package_id": "anddea.youtube",
     "version_name": "21.39.525",
-    "sha256": "4602e288876d445e05ec22c375238a62555b4601388b9684a3ea03a035cbd1ba",
+    "sha256": "5057aba2522cdae374c25364ec05d9f956b4ac4a1c4f6ab97b164d8c2a9fc3b0",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube__youtube-x86_64-lavinhoque33.json"
@@ -3151,16 +3151,6 @@
   },
   {
     "app_name": "YouTube Music",
-    "asset_name": "youtube-music-stable-armeabi-v7a-anddea.apk",
-    "package_id": "anddea.youtube.music",
-    "version_name": "9.40.51",
-    "sha256": "52515f428e3209de44471ba6ced5d005b2b486a537fb112423fb175a53c39eb3",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-stable-armeabi-v7a-anddea.apk",
-    "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-stable-armeabi-v7a-anddea.json"
-  },
-  {
-    "app_name": "YouTube Music",
     "asset_name": "youtube-music-stable-arm64-v8a-anddea.apk",
     "package_id": "anddea.youtube.music",
     "version_name": "9.40.51",
@@ -3171,13 +3161,13 @@
   },
   {
     "app_name": "YouTube Music",
-    "asset_name": "youtube-music-stable-x86-anddea.apk",
+    "asset_name": "youtube-music-stable-armeabi-v7a-anddea.apk",
     "package_id": "anddea.youtube.music",
     "version_name": "9.40.51",
-    "sha256": "5cb29f47d9e2f2f21b12473b3265d47f2d3b2302245d7357f9527b4bb4a2bfd8",
+    "sha256": "52515f428e3209de44471ba6ced5d005b2b486a537fb112423fb175a53c39eb3",
     "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-stable-x86-anddea.apk",
-    "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-stable-x86-anddea.json"
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-stable-armeabi-v7a-anddea.apk",
+    "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-stable-armeabi-v7a-anddea.json"
   },
   {
     "app_name": "YouTube Music",
@@ -3190,11 +3180,21 @@
     "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-stable-x86_64-anddea.json"
   },
   {
+    "app_name": "YouTube Music",
+    "asset_name": "youtube-music-stable-x86-anddea.apk",
+    "package_id": "anddea.youtube.music",
+    "version_name": "9.40.51",
+    "sha256": "5cb29f47d9e2f2f21b12473b3265d47f2d3b2302245d7357f9527b4bb4a2bfd8",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-stable-x86-anddea.apk",
+    "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-stable-x86-anddea.json"
+  },
+  {
     "app_name": "YouTube Reseam",
     "asset_name": "youtube-arm64-v8a-beta-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "bbe93d18dcf11199881a8060612913dc7d3d21248dbd97eef0d75ec139ad2f8e",
+    "sha256": "725bed51c70a97aff6be02b053296020d15cef52c89ec1e463c3ef312223ea3f",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-beta-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-arm64-v8a-beta-reseam.json"
@@ -3204,7 +3204,7 @@
     "asset_name": "youtube-arm64-v8a-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "a42b80ba24f6268a56d6c6b4589afe79971c77e21ca767e816694978fcd2fb22",
+    "sha256": "13c31d97217240cb70f304ba3dbe8b0c9e4d83b97fcce8d3505bb040f6c92dbe",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-arm64-v8a-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-arm64-v8a-reseam.json"
@@ -3214,7 +3214,7 @@
     "asset_name": "youtube-armeabi-v7a-beta-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "a1f7e8cd1c0d78669a81d11e8d23962f2ab364f309d193426da8ceea55885358",
+    "sha256": "f3588b2f97d0f22617afe2f0bf2f9d09692f3c8cee3145ce70bc8630d97dfa93",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-beta-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-armeabi-v7a-beta-reseam.json"
@@ -3224,7 +3224,7 @@
     "asset_name": "youtube-armeabi-v7a-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "fd2337e664558dcc92a2e5e0ae5cb073ad340b5f307328565528f7fb65d82c3d",
+    "sha256": "26645f0f1df083c83a2d9d38f477c644fb1fa4569104f5a211be82df8b985656",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-armeabi-v7a-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-armeabi-v7a-reseam.json"
@@ -3234,7 +3234,7 @@
     "asset_name": "youtube-beta-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "1077be3618eac398f31f1ee8bf5d07d3f1fafb32af71e8403e664114e11d4f16",
+    "sha256": "32fa624bd1fe204040bf89e29a9786a4479111b9209de829f06fca888da2c86c",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-beta-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-beta-reseam.json"
@@ -3244,7 +3244,7 @@
     "asset_name": "youtube-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "06bd0fbec31ef83e977988019c7b91618b1127bff14f21264fb9bebaa20e7dea",
+    "sha256": "642f41d1380bdd38c4575baf952f1a1cee6e0d93cd656b387edf9cf51e0c8fb6",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-reseam.json"
@@ -3254,7 +3254,7 @@
     "asset_name": "youtube-x86-beta-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "f3daa08fce3afdbf200ead41812188d2f372541a105e587712c7451ecaae96f7",
+    "sha256": "e4ccd13ece1e9169ecb3851141dfb84c436324c1048781011d68a939b4c74f2a",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-beta-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-x86-beta-reseam.json"
@@ -3264,7 +3264,7 @@
     "asset_name": "youtube-x86-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "f7603de3c0c24acba6cc04be8b62c4ba55151bfb372f9b34a304926154ed39ee",
+    "sha256": "2de6d89ec512ce8910de221509987e9bf9e1c8fcb14d0c77cd7fb1cc8605ab43",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-x86-reseam.json"
@@ -3274,7 +3274,7 @@
     "asset_name": "youtube-x86_64-beta-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "5f8ba3bded2392a1928f2b28e4cb9aa86609726855ed53beba4bc4d5a62ddd0d",
+    "sha256": "bf3f20290ae136ee846af56bab56a51d44d04b7c3f429d94bc5d2006513260ed",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-beta-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-x86_64-beta-reseam.json"
@@ -3284,7 +3284,7 @@
     "asset_name": "youtube-x86_64-reseam.apk",
     "package_id": "app.reseam.android.youtube",
     "version_name": "21.40.166",
-    "sha256": "5bdc17e725fde2d6f7f5459d8f2b451f19936e26615ef9b6fab3659952f92f50",
+    "sha256": "95b5d018fafadbb786f0cfa35608740ce0466ff89e55215c74336a71050d5806",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-x86_64-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.youtube__youtube-x86_64-reseam.json"
@@ -3434,7 +3434,7 @@
     "asset_name": "youtube-music-arm64-v8a-beta-lavinhoque33.apk",
     "package_id": "anddea.youtube.music",
     "version_name": "9.40.51",
-    "sha256": "761643993f0bc27ccf6d2d7e9b17ecb287058263c0aa71791eecac7af2168d98",
+    "sha256": "da61e042aabb1a4ea625104c14c9a44b665a24d6f82f4ae315bacb38122037b2",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-beta-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-arm64-v8a-beta-lavinhoque33.json"
@@ -3444,7 +3444,7 @@
     "asset_name": "youtube-music-arm64-v8a-lavinhoque33.apk",
     "package_id": "anddea.youtube.music",
     "version_name": "9.40.51",
-    "sha256": "db043497f00af91520de857e86f861376064962ad9d174cfde9c69569380ffb6",
+    "sha256": "5bbe8d325d1c001ac245feb7e0fc2f75ee73f0c59542148eb9987fa84592c8c9",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-lavinhoque33.apk",
     "discoverium_file": "../discoverium/anddea.youtube.music__youtube-music-arm64-v8a-lavinhoque33.json"
@@ -3473,8 +3473,8 @@
     "app_name": "YT Music Morphe",
     "asset_name": "youtube-music-beta-arm64-v8a-morphe.apk",
     "package_id": "app.morphe.android.apps.youtube.music",
-    "version_name": "9.47.51",
-    "sha256": "bf0617be0b2e043fcf4e007e9c482508eb2c907584d2d213df98889cca8023f9",
+    "version_name": "9.49.51",
+    "sha256": "4968d50ab75c9cc4843a450798adfca910a1a5265115ebf16adb11aebe885870",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-beta-arm64-v8a-morphe.apk",
     "discoverium_file": "../discoverium/app.morphe.android.apps.youtube.music__youtube-music-beta-arm64-v8a-morphe.json"
@@ -3534,7 +3534,7 @@
     "asset_name": "youtube-music-arm64-v8a-beta-reseam.apk",
     "package_id": "app.reseam.android.apps.youtube.music",
     "version_name": "9.40.51",
-    "sha256": "d4b0a1976e3671398e8235a899bef68c0255fb8c5a5a7a94f297ded9f3ec6193",
+    "sha256": "673ceacf627a84630be3aaff6b0edcae8521c03025decaee91024fb87ad69d6c",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-beta-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.apps.youtube.music__youtube-music-arm64-v8a-beta-reseam.json"
@@ -3544,7 +3544,7 @@
     "asset_name": "youtube-music-arm64-v8a-reseam.apk",
     "package_id": "app.reseam.android.apps.youtube.music",
     "version_name": "9.40.51",
-    "sha256": "9bdf99af2e99f201443f3281e45271f3dc03abaf394f4404197b70e5ab358915",
+    "sha256": "fd1129eed4f7984aa966a83612a12f749731220e2099f80a6799f27babaf0c2f",
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-arm64-v8a-reseam.apk",
     "discoverium_file": "../discoverium/app.reseam.android.apps.youtube.music__youtube-music-arm64-v8a-reseam.json"
@@ -3611,16 +3611,6 @@
   },
   {
     "app_name": "YT Music ReVanced",
-    "asset_name": "youtube-music-x86-revanced.apk",
-    "package_id": "app.revanced.android.apps.youtube.music",
-    "version_name": "8.40.54",
-    "sha256": "76232e62c1a654904139a3cf3c2748edcf3f3fe6f317ff1e745b6f494f3bc730",
-    "play_store_url": "",
-    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-x86-revanced.apk",
-    "discoverium_file": "../discoverium/app.revanced.android.apps.youtube.music__youtube-music-x86-revanced.json"
-  },
-  {
-    "app_name": "YT Music ReVanced",
     "asset_name": "youtube-music-x86_64-revanced.apk",
     "package_id": "app.revanced.android.apps.youtube.music",
     "version_name": "8.40.54",
@@ -3628,6 +3618,16 @@
     "play_store_url": "",
     "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-x86_64-revanced.apk",
     "discoverium_file": "../discoverium/app.revanced.android.apps.youtube.music__youtube-music-x86_64-revanced.json"
+  },
+  {
+    "app_name": "YT Music ReVanced",
+    "asset_name": "youtube-music-x86-revanced.apk",
+    "package_id": "app.revanced.android.apps.youtube.music",
+    "version_name": "8.40.54",
+    "sha256": "76232e62c1a654904139a3cf3c2748edcf3f3fe6f317ff1e745b6f494f3bc730",
+    "play_store_url": "",
+    "download_url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root/releases/download/all/youtube-music-x86-revanced.apk",
+    "discoverium_file": "../discoverium/app.revanced.android.apps.youtube.music__youtube-music-x86-revanced.json"
   },
   {
     "app_name": "Zalo",
